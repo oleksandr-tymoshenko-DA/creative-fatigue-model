@@ -1,0 +1,15 @@
+{
+  "warmup_days": 5,
+  "min_active_days": 5,
+  "min_impressions": 5000,
+  "baseline_weeks": 2,
+  "noise_floor": 0.04,
+  "tau": 0.3,
+  "cap": 2.5,
+  "break_ratio": 2.5,
+  "min_coverage": 0.6,
+  "burn": -0.12,
+  "improve": 0.1,
+  "group_step": 0.13,
+  "response_gate": -0.07
+}

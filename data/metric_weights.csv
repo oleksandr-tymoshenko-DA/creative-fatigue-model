@@ -1,0 +1,2007 @@
+platform,optimisation,format,metric,stage,direction,weight
+Meta,reach,static_image,cpm,delivery,-1,0.35
+Meta,reach,static_image,viewability,attention,1,0.0
+Meta,reach,static_image,hook_rate,attention,1,0.0
+Meta,reach,static_image,view_rate,consumption,1,0.0
+Meta,reach,static_image,hold_rate,consumption,1,0.0
+Meta,reach,static_image,avg_watch_pct,consumption,1,0.0
+Meta,reach,static_image,completion_rate,consumption,1,0.0
+Meta,reach,static_image,cpv,consumption,-1,0.0
+Meta,reach,static_image,cpcv,consumption,-1,0.0
+Meta,reach,static_image,ctr,response,1,0.240741
+Meta,reach,static_image,cpc,response,-1,0.144444
+Meta,reach,static_image,engagement_rate,response,1,0.144444
+Meta,reach,static_image,ad_recall_rate,response,1,0.12037
+Meta,reach,static_image,lp_view_rate,outcome,1,0.0
+Meta,reach,static_image,cvr,outcome,1,0.0
+Meta,reach,static_image,cpa,outcome,-1,0.0
+Meta,reach,static_image,frequency,context,-1,0.0
+Meta,reach,carousel,cpm,delivery,-1,0.35
+Meta,reach,carousel,viewability,attention,1,0.0
+Meta,reach,carousel,hook_rate,attention,1,0.0
+Meta,reach,carousel,view_rate,consumption,1,0.0
+Meta,reach,carousel,hold_rate,consumption,1,0.0
+Meta,reach,carousel,avg_watch_pct,consumption,1,0.0
+Meta,reach,carousel,completion_rate,consumption,1,0.0
+Meta,reach,carousel,cpv,consumption,-1,0.0
+Meta,reach,carousel,cpcv,consumption,-1,0.0
+Meta,reach,carousel,ctr,response,1,0.240741
+Meta,reach,carousel,cpc,response,-1,0.144444
+Meta,reach,carousel,engagement_rate,response,1,0.144444
+Meta,reach,carousel,ad_recall_rate,response,1,0.12037
+Meta,reach,carousel,lp_view_rate,outcome,1,0.0
+Meta,reach,carousel,cvr,outcome,1,0.0
+Meta,reach,carousel,cpa,outcome,-1,0.0
+Meta,reach,carousel,frequency,context,-1,0.0
+Meta,reach,short_video,cpm,delivery,-1,0.3
+Meta,reach,short_video,viewability,attention,1,0.0
+Meta,reach,short_video,hook_rate,attention,1,0.3
+Meta,reach,short_video,view_rate,consumption,1,0.044444
+Meta,reach,short_video,hold_rate,consumption,1,0.031111
+Meta,reach,short_video,avg_watch_pct,consumption,1,0.035556
+Meta,reach,short_video,completion_rate,consumption,1,0.035556
+Meta,reach,short_video,cpv,consumption,-1,0.031111
+Meta,reach,short_video,cpcv,consumption,-1,0.022222
+Meta,reach,short_video,ctr,response,1,0.074074
+Meta,reach,short_video,cpc,response,-1,0.044444
+Meta,reach,short_video,engagement_rate,response,1,0.044444
+Meta,reach,short_video,ad_recall_rate,response,1,0.037037
+Meta,reach,short_video,lp_view_rate,outcome,1,0.0
+Meta,reach,short_video,cvr,outcome,1,0.0
+Meta,reach,short_video,cpa,outcome,-1,0.0
+Meta,reach,short_video,frequency,context,-1,0.0
+Meta,reach,long_video,cpm,delivery,-1,0.3
+Meta,reach,long_video,viewability,attention,1,0.0
+Meta,reach,long_video,hook_rate,attention,1,0.3
+Meta,reach,long_video,view_rate,consumption,1,0.044444
+Meta,reach,long_video,hold_rate,consumption,1,0.031111
+Meta,reach,long_video,avg_watch_pct,consumption,1,0.035556
+Meta,reach,long_video,completion_rate,consumption,1,0.035556
+Meta,reach,long_video,cpv,consumption,-1,0.031111
+Meta,reach,long_video,cpcv,consumption,-1,0.022222
+Meta,reach,long_video,ctr,response,1,0.074074
+Meta,reach,long_video,cpc,response,-1,0.044444
+Meta,reach,long_video,engagement_rate,response,1,0.044444
+Meta,reach,long_video,ad_recall_rate,response,1,0.037037
+Meta,reach,long_video,lp_view_rate,outcome,1,0.0
+Meta,reach,long_video,cvr,outcome,1,0.0
+Meta,reach,long_video,cpa,outcome,-1,0.0
+Meta,reach,long_video,frequency,context,-1,0.0
+Meta,ad_recall,static_image,cpm,delivery,-1,0.333333
+Meta,ad_recall,static_image,viewability,attention,1,0.0
+Meta,ad_recall,static_image,hook_rate,attention,1,0.0
+Meta,ad_recall,static_image,view_rate,consumption,1,0.0
+Meta,ad_recall,static_image,hold_rate,consumption,1,0.0
+Meta,ad_recall,static_image,avg_watch_pct,consumption,1,0.0
+Meta,ad_recall,static_image,completion_rate,consumption,1,0.0
+Meta,ad_recall,static_image,cpv,consumption,-1,0.0
+Meta,ad_recall,static_image,cpcv,consumption,-1,0.0
+Meta,ad_recall,static_image,ctr,response,1,0.193237
+Meta,ad_recall,static_image,cpc,response,-1,0.115942
+Meta,ad_recall,static_image,engagement_rate,response,1,0.115942
+Meta,ad_recall,static_image,ad_recall_rate,response,1,0.241546
+Meta,ad_recall,static_image,lp_view_rate,outcome,1,0.0
+Meta,ad_recall,static_image,cvr,outcome,1,0.0
+Meta,ad_recall,static_image,cpa,outcome,-1,0.0
+Meta,ad_recall,static_image,frequency,context,-1,0.0
+Meta,ad_recall,carousel,cpm,delivery,-1,0.333333
+Meta,ad_recall,carousel,viewability,attention,1,0.0
+Meta,ad_recall,carousel,hook_rate,attention,1,0.0
+Meta,ad_recall,carousel,view_rate,consumption,1,0.0
+Meta,ad_recall,carousel,hold_rate,consumption,1,0.0
+Meta,ad_recall,carousel,avg_watch_pct,consumption,1,0.0
+Meta,ad_recall,carousel,completion_rate,consumption,1,0.0
+Meta,ad_recall,carousel,cpv,consumption,-1,0.0
+Meta,ad_recall,carousel,cpcv,consumption,-1,0.0
+Meta,ad_recall,carousel,ctr,response,1,0.193237
+Meta,ad_recall,carousel,cpc,response,-1,0.115942
+Meta,ad_recall,carousel,engagement_rate,response,1,0.115942
+Meta,ad_recall,carousel,ad_recall_rate,response,1,0.241546
+Meta,ad_recall,carousel,lp_view_rate,outcome,1,0.0
+Meta,ad_recall,carousel,cvr,outcome,1,0.0
+Meta,ad_recall,carousel,cpa,outcome,-1,0.0
+Meta,ad_recall,carousel,frequency,context,-1,0.0
+Meta,ad_recall,short_video,cpm,delivery,-1,0.15
+Meta,ad_recall,short_video,viewability,attention,1,0.0
+Meta,ad_recall,short_video,hook_rate,attention,1,0.3
+Meta,ad_recall,short_video,view_rate,consumption,1,0.055556
+Meta,ad_recall,short_video,hold_rate,consumption,1,0.038889
+Meta,ad_recall,short_video,avg_watch_pct,consumption,1,0.044444
+Meta,ad_recall,short_video,completion_rate,consumption,1,0.044444
+Meta,ad_recall,short_video,cpv,consumption,-1,0.038889
+Meta,ad_recall,short_video,cpcv,consumption,-1,0.027778
+Meta,ad_recall,short_video,ctr,response,1,0.086957
+Meta,ad_recall,short_video,cpc,response,-1,0.052174
+Meta,ad_recall,short_video,engagement_rate,response,1,0.052174
+Meta,ad_recall,short_video,ad_recall_rate,response,1,0.108696
+Meta,ad_recall,short_video,lp_view_rate,outcome,1,0.0
+Meta,ad_recall,short_video,cvr,outcome,1,0.0
+Meta,ad_recall,short_video,cpa,outcome,-1,0.0
+Meta,ad_recall,short_video,frequency,context,-1,0.0
+Meta,ad_recall,long_video,cpm,delivery,-1,0.15
+Meta,ad_recall,long_video,viewability,attention,1,0.0
+Meta,ad_recall,long_video,hook_rate,attention,1,0.3
+Meta,ad_recall,long_video,view_rate,consumption,1,0.055556
+Meta,ad_recall,long_video,hold_rate,consumption,1,0.038889
+Meta,ad_recall,long_video,avg_watch_pct,consumption,1,0.044444
+Meta,ad_recall,long_video,completion_rate,consumption,1,0.044444
+Meta,ad_recall,long_video,cpv,consumption,-1,0.038889
+Meta,ad_recall,long_video,cpcv,consumption,-1,0.027778
+Meta,ad_recall,long_video,ctr,response,1,0.086957
+Meta,ad_recall,long_video,cpc,response,-1,0.052174
+Meta,ad_recall,long_video,engagement_rate,response,1,0.052174
+Meta,ad_recall,long_video,ad_recall_rate,response,1,0.108696
+Meta,ad_recall,long_video,lp_view_rate,outcome,1,0.0
+Meta,ad_recall,long_video,cvr,outcome,1,0.0
+Meta,ad_recall,long_video,cpa,outcome,-1,0.0
+Meta,ad_recall,long_video,frequency,context,-1,0.0
+Meta,video_views,short_video,cpm,delivery,-1,0.1
+Meta,video_views,short_video,viewability,attention,1,0.0
+Meta,video_views,short_video,hook_rate,attention,1,0.2
+Meta,video_views,short_video,view_rate,consumption,1,0.195035
+Meta,video_views,short_video,hold_rate,consumption,1,0.05461
+Meta,video_views,short_video,avg_watch_pct,consumption,1,0.062411
+Meta,video_views,short_video,completion_rate,consumption,1,0.062411
+Meta,video_views,short_video,cpv,consumption,-1,0.136525
+Meta,video_views,short_video,cpcv,consumption,-1,0.039007
+Meta,video_views,short_video,ctr,response,1,0.055556
+Meta,video_views,short_video,cpc,response,-1,0.033333
+Meta,video_views,short_video,engagement_rate,response,1,0.033333
+Meta,video_views,short_video,ad_recall_rate,response,1,0.027778
+Meta,video_views,short_video,lp_view_rate,outcome,1,0.0
+Meta,video_views,short_video,cvr,outcome,1,0.0
+Meta,video_views,short_video,cpa,outcome,-1,0.0
+Meta,video_views,short_video,frequency,context,-1,0.0
+Meta,video_views,long_video,cpm,delivery,-1,0.1
+Meta,video_views,long_video,viewability,attention,1,0.0
+Meta,video_views,long_video,hook_rate,attention,1,0.2
+Meta,video_views,long_video,view_rate,consumption,1,0.195035
+Meta,video_views,long_video,hold_rate,consumption,1,0.05461
+Meta,video_views,long_video,avg_watch_pct,consumption,1,0.062411
+Meta,video_views,long_video,completion_rate,consumption,1,0.062411
+Meta,video_views,long_video,cpv,consumption,-1,0.136525
+Meta,video_views,long_video,cpcv,consumption,-1,0.039007
+Meta,video_views,long_video,ctr,response,1,0.055556
+Meta,video_views,long_video,cpc,response,-1,0.033333
+Meta,video_views,long_video,engagement_rate,response,1,0.033333
+Meta,video_views,long_video,ad_recall_rate,response,1,0.027778
+Meta,video_views,long_video,lp_view_rate,outcome,1,0.0
+Meta,video_views,long_video,cvr,outcome,1,0.0
+Meta,video_views,long_video,cpa,outcome,-1,0.0
+Meta,video_views,long_video,frequency,context,-1,0.0
+Meta,completed_views,short_video,cpm,delivery,-1,0.1
+Meta,completed_views,short_video,viewability,attention,1,0.0
+Meta,completed_views,short_video,hook_rate,attention,1,0.15
+Meta,completed_views,short_video,view_rate,consumption,1,0.093023
+Meta,completed_views,short_video,hold_rate,consumption,1,0.065116
+Meta,completed_views,short_video,avg_watch_pct,consumption,1,0.074419
+Meta,completed_views,short_video,completion_rate,consumption,1,0.186047
+Meta,completed_views,short_video,cpv,consumption,-1,0.065116
+Meta,completed_views,short_video,cpcv,consumption,-1,0.116279
+Meta,completed_views,short_video,ctr,response,1,0.055556
+Meta,completed_views,short_video,cpc,response,-1,0.033333
+Meta,completed_views,short_video,engagement_rate,response,1,0.033333
+Meta,completed_views,short_video,ad_recall_rate,response,1,0.027778
+Meta,completed_views,short_video,lp_view_rate,outcome,1,0.0
+Meta,completed_views,short_video,cvr,outcome,1,0.0
+Meta,completed_views,short_video,cpa,outcome,-1,0.0
+Meta,completed_views,short_video,frequency,context,-1,0.0
+Meta,completed_views,long_video,cpm,delivery,-1,0.1
+Meta,completed_views,long_video,viewability,attention,1,0.0
+Meta,completed_views,long_video,hook_rate,attention,1,0.15
+Meta,completed_views,long_video,view_rate,consumption,1,0.093023
+Meta,completed_views,long_video,hold_rate,consumption,1,0.065116
+Meta,completed_views,long_video,avg_watch_pct,consumption,1,0.074419
+Meta,completed_views,long_video,completion_rate,consumption,1,0.186047
+Meta,completed_views,long_video,cpv,consumption,-1,0.065116
+Meta,completed_views,long_video,cpcv,consumption,-1,0.116279
+Meta,completed_views,long_video,ctr,response,1,0.055556
+Meta,completed_views,long_video,cpc,response,-1,0.033333
+Meta,completed_views,long_video,engagement_rate,response,1,0.033333
+Meta,completed_views,long_video,ad_recall_rate,response,1,0.027778
+Meta,completed_views,long_video,lp_view_rate,outcome,1,0.0
+Meta,completed_views,long_video,cvr,outcome,1,0.0
+Meta,completed_views,long_video,cpa,outcome,-1,0.0
+Meta,completed_views,long_video,frequency,context,-1,0.0
+Meta,engagement,static_image,cpm,delivery,-1,0.08125
+Meta,engagement,static_image,viewability,attention,1,0.0
+Meta,engagement,static_image,hook_rate,attention,1,0.0
+Meta,engagement,static_image,view_rate,consumption,1,0.0
+Meta,engagement,static_image,hold_rate,consumption,1,0.0
+Meta,engagement,static_image,avg_watch_pct,consumption,1,0.0
+Meta,engagement,static_image,completion_rate,consumption,1,0.0
+Meta,engagement,static_image,cpv,consumption,-1,0.0
+Meta,engagement,static_image,cpcv,consumption,-1,0.0
+Meta,engagement,static_image,ctr,response,1,0.270833
+Meta,engagement,static_image,cpc,response,-1,0.1625
+Meta,engagement,static_image,engagement_rate,response,1,0.35
+Meta,engagement,static_image,ad_recall_rate,response,1,0.135417
+Meta,engagement,static_image,lp_view_rate,outcome,1,0.0
+Meta,engagement,static_image,cvr,outcome,1,0.0
+Meta,engagement,static_image,cpa,outcome,-1,0.0
+Meta,engagement,static_image,frequency,context,-1,0.0
+Meta,engagement,carousel,cpm,delivery,-1,0.08125
+Meta,engagement,carousel,viewability,attention,1,0.0
+Meta,engagement,carousel,hook_rate,attention,1,0.0
+Meta,engagement,carousel,view_rate,consumption,1,0.0
+Meta,engagement,carousel,hold_rate,consumption,1,0.0
+Meta,engagement,carousel,avg_watch_pct,consumption,1,0.0
+Meta,engagement,carousel,completion_rate,consumption,1,0.0
+Meta,engagement,carousel,cpv,consumption,-1,0.0
+Meta,engagement,carousel,cpcv,consumption,-1,0.0
+Meta,engagement,carousel,ctr,response,1,0.270833
+Meta,engagement,carousel,cpc,response,-1,0.1625
+Meta,engagement,carousel,engagement_rate,response,1,0.35
+Meta,engagement,carousel,ad_recall_rate,response,1,0.135417
+Meta,engagement,carousel,lp_view_rate,outcome,1,0.0
+Meta,engagement,carousel,cvr,outcome,1,0.0
+Meta,engagement,carousel,cpa,outcome,-1,0.0
+Meta,engagement,carousel,frequency,context,-1,0.0
+Meta,engagement,short_video,cpm,delivery,-1,0.050847
+Meta,engagement,short_video,viewability,attention,1,0.0
+Meta,engagement,short_video,hook_rate,attention,1,0.20339
+Meta,engagement,short_video,view_rate,consumption,1,0.033898
+Meta,engagement,short_video,hold_rate,consumption,1,0.023729
+Meta,engagement,short_video,avg_watch_pct,consumption,1,0.027119
+Meta,engagement,short_video,completion_rate,consumption,1,0.027119
+Meta,engagement,short_video,cpv,consumption,-1,0.023729
+Meta,engagement,short_video,cpcv,consumption,-1,0.0
+Meta,engagement,short_video,ctr,response,1,0.169492
+Meta,engagement,short_video,cpc,response,-1,0.101695
+Meta,engagement,short_video,engagement_rate,response,1,0.254237
+Meta,engagement,short_video,ad_recall_rate,response,1,0.084746
+Meta,engagement,short_video,lp_view_rate,outcome,1,0.0
+Meta,engagement,short_video,cvr,outcome,1,0.0
+Meta,engagement,short_video,cpa,outcome,-1,0.0
+Meta,engagement,short_video,frequency,context,-1,0.0
+Meta,engagement,long_video,cpm,delivery,-1,0.050847
+Meta,engagement,long_video,viewability,attention,1,0.0
+Meta,engagement,long_video,hook_rate,attention,1,0.20339
+Meta,engagement,long_video,view_rate,consumption,1,0.033898
+Meta,engagement,long_video,hold_rate,consumption,1,0.023729
+Meta,engagement,long_video,avg_watch_pct,consumption,1,0.027119
+Meta,engagement,long_video,completion_rate,consumption,1,0.027119
+Meta,engagement,long_video,cpv,consumption,-1,0.023729
+Meta,engagement,long_video,cpcv,consumption,-1,0.0
+Meta,engagement,long_video,ctr,response,1,0.169492
+Meta,engagement,long_video,cpc,response,-1,0.101695
+Meta,engagement,long_video,engagement_rate,response,1,0.254237
+Meta,engagement,long_video,ad_recall_rate,response,1,0.084746
+Meta,engagement,long_video,lp_view_rate,outcome,1,0.0
+Meta,engagement,long_video,cvr,outcome,1,0.0
+Meta,engagement,long_video,cpa,outcome,-1,0.0
+Meta,engagement,long_video,frequency,context,-1,0.0
+Meta,clicks,static_image,cpm,delivery,-1,0.075341
+Meta,clicks,static_image,viewability,attention,1,0.0
+Meta,clicks,static_image,hook_rate,attention,1,0.0
+Meta,clicks,static_image,view_rate,consumption,1,0.0
+Meta,clicks,static_image,hold_rate,consumption,1,0.0
+Meta,clicks,static_image,avg_watch_pct,consumption,1,0.0
+Meta,clicks,static_image,completion_rate,consumption,1,0.0
+Meta,clicks,static_image,cpv,consumption,-1,0.0
+Meta,clicks,static_image,cpcv,consumption,-1,0.0
+Meta,clicks,static_image,ctr,response,1,0.35
+Meta,clicks,static_image,cpc,response,-1,0.288068
+Meta,clicks,static_image,engagement_rate,response,1,0.115227
+Meta,clicks,static_image,ad_recall_rate,response,1,0.096023
+Meta,clicks,static_image,lp_view_rate,outcome,1,0.075341
+Meta,clicks,static_image,cvr,outcome,1,0.0
+Meta,clicks,static_image,cpa,outcome,-1,0.0
+Meta,clicks,static_image,frequency,context,-1,0.0
+Meta,clicks,carousel,cpm,delivery,-1,0.075341
+Meta,clicks,carousel,viewability,attention,1,0.0
+Meta,clicks,carousel,hook_rate,attention,1,0.0
+Meta,clicks,carousel,view_rate,consumption,1,0.0
+Meta,clicks,carousel,hold_rate,consumption,1,0.0
+Meta,clicks,carousel,avg_watch_pct,consumption,1,0.0
+Meta,clicks,carousel,completion_rate,consumption,1,0.0
+Meta,clicks,carousel,cpv,consumption,-1,0.0
+Meta,clicks,carousel,cpcv,consumption,-1,0.0
+Meta,clicks,carousel,ctr,response,1,0.35
+Meta,clicks,carousel,cpc,response,-1,0.288068
+Meta,clicks,carousel,engagement_rate,response,1,0.115227
+Meta,clicks,carousel,ad_recall_rate,response,1,0.096023
+Meta,clicks,carousel,lp_view_rate,outcome,1,0.075341
+Meta,clicks,carousel,cvr,outcome,1,0.0
+Meta,clicks,carousel,cpa,outcome,-1,0.0
+Meta,clicks,carousel,frequency,context,-1,0.0
+Meta,clicks,short_video,cpm,delivery,-1,0.054217
+Meta,clicks,short_video,viewability,attention,1,0.0
+Meta,clicks,short_video,hook_rate,attention,1,0.162651
+Meta,clicks,short_video,view_rate,consumption,1,0.024096
+Meta,clicks,short_video,hold_rate,consumption,1,0.0
+Meta,clicks,short_video,avg_watch_pct,consumption,1,0.0
+Meta,clicks,short_video,completion_rate,consumption,1,0.0
+Meta,clicks,short_video,cpv,consumption,-1,0.0
+Meta,clicks,short_video,cpcv,consumption,-1,0.0
+Meta,clicks,short_video,ctr,response,1,0.3455
+Meta,clicks,short_video,cpc,response,-1,0.2073
+Meta,clicks,short_video,engagement_rate,response,1,0.08292
+Meta,clicks,short_video,ad_recall_rate,response,1,0.0691
+Meta,clicks,short_video,lp_view_rate,outcome,1,0.054217
+Meta,clicks,short_video,cvr,outcome,1,0.0
+Meta,clicks,short_video,cpa,outcome,-1,0.0
+Meta,clicks,short_video,frequency,context,-1,0.0
+Meta,clicks,long_video,cpm,delivery,-1,0.054217
+Meta,clicks,long_video,viewability,attention,1,0.0
+Meta,clicks,long_video,hook_rate,attention,1,0.162651
+Meta,clicks,long_video,view_rate,consumption,1,0.024096
+Meta,clicks,long_video,hold_rate,consumption,1,0.0
+Meta,clicks,long_video,avg_watch_pct,consumption,1,0.0
+Meta,clicks,long_video,completion_rate,consumption,1,0.0
+Meta,clicks,long_video,cpv,consumption,-1,0.0
+Meta,clicks,long_video,cpcv,consumption,-1,0.0
+Meta,clicks,long_video,ctr,response,1,0.3455
+Meta,clicks,long_video,cpc,response,-1,0.2073
+Meta,clicks,long_video,engagement_rate,response,1,0.08292
+Meta,clicks,long_video,ad_recall_rate,response,1,0.0691
+Meta,clicks,long_video,lp_view_rate,outcome,1,0.054217
+Meta,clicks,long_video,cvr,outcome,1,0.0
+Meta,clicks,long_video,cpa,outcome,-1,0.0
+Meta,clicks,long_video,frequency,context,-1,0.0
+Meta,landing_page_views,static_image,cpm,delivery,-1,0.065
+Meta,landing_page_views,static_image,viewability,attention,1,0.0
+Meta,landing_page_views,static_image,hook_rate,attention,1,0.0
+Meta,landing_page_views,static_image,view_rate,consumption,1,0.0
+Meta,landing_page_views,static_image,hold_rate,consumption,1,0.0
+Meta,landing_page_views,static_image,avg_watch_pct,consumption,1,0.0
+Meta,landing_page_views,static_image,completion_rate,consumption,1,0.0
+Meta,landing_page_views,static_image,cpv,consumption,-1,0.0
+Meta,landing_page_views,static_image,cpcv,consumption,-1,0.0
+Meta,landing_page_views,static_image,ctr,response,1,0.348214
+Meta,landing_page_views,static_image,cpc,response,-1,0.083571
+Meta,landing_page_views,static_image,engagement_rate,response,1,0.083571
+Meta,landing_page_views,static_image,ad_recall_rate,response,1,0.069643
+Meta,landing_page_views,static_image,lp_view_rate,outcome,1,0.35
+Meta,landing_page_views,static_image,cvr,outcome,1,0.0
+Meta,landing_page_views,static_image,cpa,outcome,-1,0.0
+Meta,landing_page_views,static_image,frequency,context,-1,0.0
+Meta,landing_page_views,carousel,cpm,delivery,-1,0.065
+Meta,landing_page_views,carousel,viewability,attention,1,0.0
+Meta,landing_page_views,carousel,hook_rate,attention,1,0.0
+Meta,landing_page_views,carousel,view_rate,consumption,1,0.0
+Meta,landing_page_views,carousel,hold_rate,consumption,1,0.0
+Meta,landing_page_views,carousel,avg_watch_pct,consumption,1,0.0
+Meta,landing_page_views,carousel,completion_rate,consumption,1,0.0
+Meta,landing_page_views,carousel,cpv,consumption,-1,0.0
+Meta,landing_page_views,carousel,cpcv,consumption,-1,0.0
+Meta,landing_page_views,carousel,ctr,response,1,0.348214
+Meta,landing_page_views,carousel,cpc,response,-1,0.083571
+Meta,landing_page_views,carousel,engagement_rate,response,1,0.083571
+Meta,landing_page_views,carousel,ad_recall_rate,response,1,0.069643
+Meta,landing_page_views,carousel,lp_view_rate,outcome,1,0.35
+Meta,landing_page_views,carousel,cvr,outcome,1,0.0
+Meta,landing_page_views,carousel,cpa,outcome,-1,0.0
+Meta,landing_page_views,carousel,frequency,context,-1,0.0
+Meta,landing_page_views,short_video,cpm,delivery,-1,0.052632
+Meta,landing_page_views,short_video,viewability,attention,1,0.0
+Meta,landing_page_views,short_video,hook_rate,attention,1,0.157895
+Meta,landing_page_views,short_video,view_rate,consumption,1,0.0
+Meta,landing_page_views,short_video,hold_rate,consumption,1,0.0
+Meta,landing_page_views,short_video,avg_watch_pct,consumption,1,0.0
+Meta,landing_page_views,short_video,completion_rate,consumption,1,0.0
+Meta,landing_page_views,short_video,cpv,consumption,-1,0.0
+Meta,landing_page_views,short_video,cpcv,consumption,-1,0.0
+Meta,landing_page_views,short_video,ctr,response,1,0.281955
+Meta,landing_page_views,short_video,cpc,response,-1,0.067669
+Meta,landing_page_views,short_video,engagement_rate,response,1,0.067669
+Meta,landing_page_views,short_video,ad_recall_rate,response,1,0.056391
+Meta,landing_page_views,short_video,lp_view_rate,outcome,1,0.315789
+Meta,landing_page_views,short_video,cvr,outcome,1,0.0
+Meta,landing_page_views,short_video,cpa,outcome,-1,0.0
+Meta,landing_page_views,short_video,frequency,context,-1,0.0
+Meta,landing_page_views,long_video,cpm,delivery,-1,0.052632
+Meta,landing_page_views,long_video,viewability,attention,1,0.0
+Meta,landing_page_views,long_video,hook_rate,attention,1,0.157895
+Meta,landing_page_views,long_video,view_rate,consumption,1,0.0
+Meta,landing_page_views,long_video,hold_rate,consumption,1,0.0
+Meta,landing_page_views,long_video,avg_watch_pct,consumption,1,0.0
+Meta,landing_page_views,long_video,completion_rate,consumption,1,0.0
+Meta,landing_page_views,long_video,cpv,consumption,-1,0.0
+Meta,landing_page_views,long_video,cpcv,consumption,-1,0.0
+Meta,landing_page_views,long_video,ctr,response,1,0.281955
+Meta,landing_page_views,long_video,cpc,response,-1,0.067669
+Meta,landing_page_views,long_video,engagement_rate,response,1,0.067669
+Meta,landing_page_views,long_video,ad_recall_rate,response,1,0.056391
+Meta,landing_page_views,long_video,lp_view_rate,outcome,1,0.315789
+Meta,landing_page_views,long_video,cvr,outcome,1,0.0
+Meta,landing_page_views,long_video,cpa,outcome,-1,0.0
+Meta,landing_page_views,long_video,frequency,context,-1,0.0
+Meta,leads,static_image,cpm,delivery,-1,0.058824
+Meta,leads,static_image,viewability,attention,1,0.0
+Meta,leads,static_image,hook_rate,attention,1,0.0
+Meta,leads,static_image,view_rate,consumption,1,0.0
+Meta,leads,static_image,hold_rate,consumption,1,0.0
+Meta,leads,static_image,avg_watch_pct,consumption,1,0.0
+Meta,leads,static_image,completion_rate,consumption,1,0.0
+Meta,leads,static_image,cpv,consumption,-1,0.0
+Meta,leads,static_image,cpcv,consumption,-1,0.0
+Meta,leads,static_image,ctr,response,1,0.130719
+Meta,leads,static_image,cpc,response,-1,0.078431
+Meta,leads,static_image,engagement_rate,response,1,0.078431
+Meta,leads,static_image,ad_recall_rate,response,1,0.065359
+Meta,leads,static_image,lp_view_rate,outcome,1,0.069204
+Meta,leads,static_image,cvr,outcome,1,0.288351
+Meta,leads,static_image,cpa,outcome,-1,0.230681
+Meta,leads,static_image,frequency,context,-1,0.0
+Meta,leads,carousel,cpm,delivery,-1,0.058824
+Meta,leads,carousel,viewability,attention,1,0.0
+Meta,leads,carousel,hook_rate,attention,1,0.0
+Meta,leads,carousel,view_rate,consumption,1,0.0
+Meta,leads,carousel,hold_rate,consumption,1,0.0
+Meta,leads,carousel,avg_watch_pct,consumption,1,0.0
+Meta,leads,carousel,completion_rate,consumption,1,0.0
+Meta,leads,carousel,cpv,consumption,-1,0.0
+Meta,leads,carousel,cpcv,consumption,-1,0.0
+Meta,leads,carousel,ctr,response,1,0.130719
+Meta,leads,carousel,cpc,response,-1,0.078431
+Meta,leads,carousel,engagement_rate,response,1,0.078431
+Meta,leads,carousel,ad_recall_rate,response,1,0.065359
+Meta,leads,carousel,lp_view_rate,outcome,1,0.069204
+Meta,leads,carousel,cvr,outcome,1,0.288351
+Meta,leads,carousel,cpa,outcome,-1,0.230681
+Meta,leads,carousel,frequency,context,-1,0.0
+Meta,leads,short_video,cpm,delivery,-1,0.052632
+Meta,leads,short_video,viewability,attention,1,0.0
+Meta,leads,short_video,hook_rate,attention,1,0.105263
+Meta,leads,short_video,view_rate,consumption,1,0.0
+Meta,leads,short_video,hold_rate,consumption,1,0.0
+Meta,leads,short_video,avg_watch_pct,consumption,1,0.0
+Meta,leads,short_video,completion_rate,consumption,1,0.0
+Meta,leads,short_video,cpv,consumption,-1,0.0
+Meta,leads,short_video,cpcv,consumption,-1,0.0
+Meta,leads,short_video,ctr,response,1,0.116959
+Meta,leads,short_video,cpc,response,-1,0.070175
+Meta,leads,short_video,engagement_rate,response,1,0.070175
+Meta,leads,short_video,ad_recall_rate,response,1,0.05848
+Meta,leads,short_video,lp_view_rate,outcome,1,0.06192
+Meta,leads,short_video,cvr,outcome,1,0.257998
+Meta,leads,short_video,cpa,outcome,-1,0.206398
+Meta,leads,short_video,frequency,context,-1,0.0
+Meta,leads,long_video,cpm,delivery,-1,0.052632
+Meta,leads,long_video,viewability,attention,1,0.0
+Meta,leads,long_video,hook_rate,attention,1,0.105263
+Meta,leads,long_video,view_rate,consumption,1,0.0
+Meta,leads,long_video,hold_rate,consumption,1,0.0
+Meta,leads,long_video,avg_watch_pct,consumption,1,0.0
+Meta,leads,long_video,completion_rate,consumption,1,0.0
+Meta,leads,long_video,cpv,consumption,-1,0.0
+Meta,leads,long_video,cpcv,consumption,-1,0.0
+Meta,leads,long_video,ctr,response,1,0.116959
+Meta,leads,long_video,cpc,response,-1,0.070175
+Meta,leads,long_video,engagement_rate,response,1,0.070175
+Meta,leads,long_video,ad_recall_rate,response,1,0.05848
+Meta,leads,long_video,lp_view_rate,outcome,1,0.06192
+Meta,leads,long_video,cvr,outcome,1,0.257998
+Meta,leads,long_video,cpa,outcome,-1,0.206398
+Meta,leads,long_video,frequency,context,-1,0.0
+Meta,purchases,static_image,cpm,delivery,-1,0.058824
+Meta,purchases,static_image,viewability,attention,1,0.0
+Meta,purchases,static_image,hook_rate,attention,1,0.0
+Meta,purchases,static_image,view_rate,consumption,1,0.0
+Meta,purchases,static_image,hold_rate,consumption,1,0.0
+Meta,purchases,static_image,avg_watch_pct,consumption,1,0.0
+Meta,purchases,static_image,completion_rate,consumption,1,0.0
+Meta,purchases,static_image,cpv,consumption,-1,0.0
+Meta,purchases,static_image,cpcv,consumption,-1,0.0
+Meta,purchases,static_image,ctr,response,1,0.108932
+Meta,purchases,static_image,cpc,response,-1,0.065359
+Meta,purchases,static_image,engagement_rate,response,1,0.065359
+Meta,purchases,static_image,ad_recall_rate,response,1,0.054466
+Meta,purchases,static_image,lp_view_rate,outcome,1,0.076125
+Meta,purchases,static_image,cvr,outcome,1,0.317186
+Meta,purchases,static_image,cpa,outcome,-1,0.253749
+Meta,purchases,static_image,frequency,context,-1,0.0
+Meta,purchases,carousel,cpm,delivery,-1,0.058824
+Meta,purchases,carousel,viewability,attention,1,0.0
+Meta,purchases,carousel,hook_rate,attention,1,0.0
+Meta,purchases,carousel,view_rate,consumption,1,0.0
+Meta,purchases,carousel,hold_rate,consumption,1,0.0
+Meta,purchases,carousel,avg_watch_pct,consumption,1,0.0
+Meta,purchases,carousel,completion_rate,consumption,1,0.0
+Meta,purchases,carousel,cpv,consumption,-1,0.0
+Meta,purchases,carousel,cpcv,consumption,-1,0.0
+Meta,purchases,carousel,ctr,response,1,0.108932
+Meta,purchases,carousel,cpc,response,-1,0.065359
+Meta,purchases,carousel,engagement_rate,response,1,0.065359
+Meta,purchases,carousel,ad_recall_rate,response,1,0.054466
+Meta,purchases,carousel,lp_view_rate,outcome,1,0.076125
+Meta,purchases,carousel,cvr,outcome,1,0.317186
+Meta,purchases,carousel,cpa,outcome,-1,0.253749
+Meta,purchases,carousel,frequency,context,-1,0.0
+Meta,purchases,short_video,cpm,delivery,-1,0.052632
+Meta,purchases,short_video,viewability,attention,1,0.0
+Meta,purchases,short_video,hook_rate,attention,1,0.105263
+Meta,purchases,short_video,view_rate,consumption,1,0.0
+Meta,purchases,short_video,hold_rate,consumption,1,0.0
+Meta,purchases,short_video,avg_watch_pct,consumption,1,0.0
+Meta,purchases,short_video,completion_rate,consumption,1,0.0
+Meta,purchases,short_video,cpv,consumption,-1,0.0
+Meta,purchases,short_video,cpcv,consumption,-1,0.0
+Meta,purchases,short_video,ctr,response,1,0.097466
+Meta,purchases,short_video,cpc,response,-1,0.05848
+Meta,purchases,short_video,engagement_rate,response,1,0.05848
+Meta,purchases,short_video,ad_recall_rate,response,1,0.048733
+Meta,purchases,short_video,lp_view_rate,outcome,1,0.068111
+Meta,purchases,short_video,cvr,outcome,1,0.283798
+Meta,purchases,short_video,cpa,outcome,-1,0.227038
+Meta,purchases,short_video,frequency,context,-1,0.0
+Meta,purchases,long_video,cpm,delivery,-1,0.052632
+Meta,purchases,long_video,viewability,attention,1,0.0
+Meta,purchases,long_video,hook_rate,attention,1,0.105263
+Meta,purchases,long_video,view_rate,consumption,1,0.0
+Meta,purchases,long_video,hold_rate,consumption,1,0.0
+Meta,purchases,long_video,avg_watch_pct,consumption,1,0.0
+Meta,purchases,long_video,completion_rate,consumption,1,0.0
+Meta,purchases,long_video,cpv,consumption,-1,0.0
+Meta,purchases,long_video,cpcv,consumption,-1,0.0
+Meta,purchases,long_video,ctr,response,1,0.097466
+Meta,purchases,long_video,cpc,response,-1,0.05848
+Meta,purchases,long_video,engagement_rate,response,1,0.05848
+Meta,purchases,long_video,ad_recall_rate,response,1,0.048733
+Meta,purchases,long_video,lp_view_rate,outcome,1,0.068111
+Meta,purchases,long_video,cvr,outcome,1,0.283798
+Meta,purchases,long_video,cpa,outcome,-1,0.227038
+Meta,purchases,long_video,frequency,context,-1,0.0
+TikTok,reach,carousel,cpm,delivery,-1,0.35
+TikTok,reach,carousel,viewability,attention,1,0.0
+TikTok,reach,carousel,hook_rate,attention,1,0.0
+TikTok,reach,carousel,view_rate,consumption,1,0.0
+TikTok,reach,carousel,hold_rate,consumption,1,0.0
+TikTok,reach,carousel,avg_watch_pct,consumption,1,0.0
+TikTok,reach,carousel,completion_rate,consumption,1,0.0
+TikTok,reach,carousel,cpv,consumption,-1,0.0
+TikTok,reach,carousel,cpcv,consumption,-1,0.0
+TikTok,reach,carousel,ctr,response,1,0.295455
+TikTok,reach,carousel,cpc,response,-1,0.177273
+TikTok,reach,carousel,engagement_rate,response,1,0.177273
+TikTok,reach,carousel,ad_recall_rate,response,1,0.0
+TikTok,reach,carousel,lp_view_rate,outcome,1,0.0
+TikTok,reach,carousel,cvr,outcome,1,0.0
+TikTok,reach,carousel,cpa,outcome,-1,0.0
+TikTok,reach,carousel,frequency,context,-1,0.0
+TikTok,reach,short_video,cpm,delivery,-1,0.3
+TikTok,reach,short_video,viewability,attention,1,0.0
+TikTok,reach,short_video,hook_rate,attention,1,0.3
+TikTok,reach,short_video,view_rate,consumption,1,0.044444
+TikTok,reach,short_video,hold_rate,consumption,1,0.031111
+TikTok,reach,short_video,avg_watch_pct,consumption,1,0.035556
+TikTok,reach,short_video,completion_rate,consumption,1,0.035556
+TikTok,reach,short_video,cpv,consumption,-1,0.031111
+TikTok,reach,short_video,cpcv,consumption,-1,0.022222
+TikTok,reach,short_video,ctr,response,1,0.090909
+TikTok,reach,short_video,cpc,response,-1,0.054545
+TikTok,reach,short_video,engagement_rate,response,1,0.054545
+TikTok,reach,short_video,ad_recall_rate,response,1,0.0
+TikTok,reach,short_video,lp_view_rate,outcome,1,0.0
+TikTok,reach,short_video,cvr,outcome,1,0.0
+TikTok,reach,short_video,cpa,outcome,-1,0.0
+TikTok,reach,short_video,frequency,context,-1,0.0
+TikTok,reach,long_video,cpm,delivery,-1,0.3
+TikTok,reach,long_video,viewability,attention,1,0.0
+TikTok,reach,long_video,hook_rate,attention,1,0.3
+TikTok,reach,long_video,view_rate,consumption,1,0.044444
+TikTok,reach,long_video,hold_rate,consumption,1,0.031111
+TikTok,reach,long_video,avg_watch_pct,consumption,1,0.035556
+TikTok,reach,long_video,completion_rate,consumption,1,0.035556
+TikTok,reach,long_video,cpv,consumption,-1,0.031111
+TikTok,reach,long_video,cpcv,consumption,-1,0.022222
+TikTok,reach,long_video,ctr,response,1,0.090909
+TikTok,reach,long_video,cpc,response,-1,0.054545
+TikTok,reach,long_video,engagement_rate,response,1,0.054545
+TikTok,reach,long_video,ad_recall_rate,response,1,0.0
+TikTok,reach,long_video,lp_view_rate,outcome,1,0.0
+TikTok,reach,long_video,cvr,outcome,1,0.0
+TikTok,reach,long_video,cpa,outcome,-1,0.0
+TikTok,reach,long_video,frequency,context,-1,0.0
+TikTok,video_views,short_video,cpm,delivery,-1,0.1
+TikTok,video_views,short_video,viewability,attention,1,0.0
+TikTok,video_views,short_video,hook_rate,attention,1,0.2
+TikTok,video_views,short_video,view_rate,consumption,1,0.195035
+TikTok,video_views,short_video,hold_rate,consumption,1,0.05461
+TikTok,video_views,short_video,avg_watch_pct,consumption,1,0.062411
+TikTok,video_views,short_video,completion_rate,consumption,1,0.062411
+TikTok,video_views,short_video,cpv,consumption,-1,0.136525
+TikTok,video_views,short_video,cpcv,consumption,-1,0.039007
+TikTok,video_views,short_video,ctr,response,1,0.068182
+TikTok,video_views,short_video,cpc,response,-1,0.040909
+TikTok,video_views,short_video,engagement_rate,response,1,0.040909
+TikTok,video_views,short_video,ad_recall_rate,response,1,0.0
+TikTok,video_views,short_video,lp_view_rate,outcome,1,0.0
+TikTok,video_views,short_video,cvr,outcome,1,0.0
+TikTok,video_views,short_video,cpa,outcome,-1,0.0
+TikTok,video_views,short_video,frequency,context,-1,0.0
+TikTok,video_views,long_video,cpm,delivery,-1,0.1
+TikTok,video_views,long_video,viewability,attention,1,0.0
+TikTok,video_views,long_video,hook_rate,attention,1,0.2
+TikTok,video_views,long_video,view_rate,consumption,1,0.195035
+TikTok,video_views,long_video,hold_rate,consumption,1,0.05461
+TikTok,video_views,long_video,avg_watch_pct,consumption,1,0.062411
+TikTok,video_views,long_video,completion_rate,consumption,1,0.062411
+TikTok,video_views,long_video,cpv,consumption,-1,0.136525
+TikTok,video_views,long_video,cpcv,consumption,-1,0.039007
+TikTok,video_views,long_video,ctr,response,1,0.068182
+TikTok,video_views,long_video,cpc,response,-1,0.040909
+TikTok,video_views,long_video,engagement_rate,response,1,0.040909
+TikTok,video_views,long_video,ad_recall_rate,response,1,0.0
+TikTok,video_views,long_video,lp_view_rate,outcome,1,0.0
+TikTok,video_views,long_video,cvr,outcome,1,0.0
+TikTok,video_views,long_video,cpa,outcome,-1,0.0
+TikTok,video_views,long_video,frequency,context,-1,0.0
+TikTok,completed_views,short_video,cpm,delivery,-1,0.1
+TikTok,completed_views,short_video,viewability,attention,1,0.0
+TikTok,completed_views,short_video,hook_rate,attention,1,0.15
+TikTok,completed_views,short_video,view_rate,consumption,1,0.093023
+TikTok,completed_views,short_video,hold_rate,consumption,1,0.065116
+TikTok,completed_views,short_video,avg_watch_pct,consumption,1,0.074419
+TikTok,completed_views,short_video,completion_rate,consumption,1,0.186047
+TikTok,completed_views,short_video,cpv,consumption,-1,0.065116
+TikTok,completed_views,short_video,cpcv,consumption,-1,0.116279
+TikTok,completed_views,short_video,ctr,response,1,0.068182
+TikTok,completed_views,short_video,cpc,response,-1,0.040909
+TikTok,completed_views,short_video,engagement_rate,response,1,0.040909
+TikTok,completed_views,short_video,ad_recall_rate,response,1,0.0
+TikTok,completed_views,short_video,lp_view_rate,outcome,1,0.0
+TikTok,completed_views,short_video,cvr,outcome,1,0.0
+TikTok,completed_views,short_video,cpa,outcome,-1,0.0
+TikTok,completed_views,short_video,frequency,context,-1,0.0
+TikTok,completed_views,long_video,cpm,delivery,-1,0.1
+TikTok,completed_views,long_video,viewability,attention,1,0.0
+TikTok,completed_views,long_video,hook_rate,attention,1,0.15
+TikTok,completed_views,long_video,view_rate,consumption,1,0.093023
+TikTok,completed_views,long_video,hold_rate,consumption,1,0.065116
+TikTok,completed_views,long_video,avg_watch_pct,consumption,1,0.074419
+TikTok,completed_views,long_video,completion_rate,consumption,1,0.186047
+TikTok,completed_views,long_video,cpv,consumption,-1,0.065116
+TikTok,completed_views,long_video,cpcv,consumption,-1,0.116279
+TikTok,completed_views,long_video,ctr,response,1,0.068182
+TikTok,completed_views,long_video,cpc,response,-1,0.040909
+TikTok,completed_views,long_video,engagement_rate,response,1,0.040909
+TikTok,completed_views,long_video,ad_recall_rate,response,1,0.0
+TikTok,completed_views,long_video,lp_view_rate,outcome,1,0.0
+TikTok,completed_views,long_video,cvr,outcome,1,0.0
+TikTok,completed_views,long_video,cpa,outcome,-1,0.0
+TikTok,completed_views,long_video,frequency,context,-1,0.0
+TikTok,engagement,carousel,cpm,delivery,-1,0.090359
+TikTok,engagement,carousel,viewability,attention,1,0.0
+TikTok,engagement,carousel,hook_rate,attention,1,0.0
+TikTok,engagement,carousel,view_rate,consumption,1,0.0
+TikTok,engagement,carousel,hold_rate,consumption,1,0.0
+TikTok,engagement,carousel,avg_watch_pct,consumption,1,0.0
+TikTok,engagement,carousel,completion_rate,consumption,1,0.0
+TikTok,engagement,carousel,cpv,consumption,-1,0.0
+TikTok,engagement,carousel,cpcv,consumption,-1,0.0
+TikTok,engagement,carousel,ctr,response,1,0.349776
+TikTok,engagement,carousel,cpc,response,-1,0.209865
+TikTok,engagement,carousel,engagement_rate,response,1,0.35
+TikTok,engagement,carousel,ad_recall_rate,response,1,0.0
+TikTok,engagement,carousel,lp_view_rate,outcome,1,0.0
+TikTok,engagement,carousel,cvr,outcome,1,0.0
+TikTok,engagement,carousel,cpa,outcome,-1,0.0
+TikTok,engagement,carousel,frequency,context,-1,0.0
+TikTok,engagement,short_video,cpm,delivery,-1,0.050847
+TikTok,engagement,short_video,viewability,attention,1,0.0
+TikTok,engagement,short_video,hook_rate,attention,1,0.20339
+TikTok,engagement,short_video,view_rate,consumption,1,0.033898
+TikTok,engagement,short_video,hold_rate,consumption,1,0.023729
+TikTok,engagement,short_video,avg_watch_pct,consumption,1,0.027119
+TikTok,engagement,short_video,completion_rate,consumption,1,0.027119
+TikTok,engagement,short_video,cpv,consumption,-1,0.023729
+TikTok,engagement,short_video,cpcv,consumption,-1,0.0
+TikTok,engagement,short_video,ctr,response,1,0.196829
+TikTok,engagement,short_video,cpc,response,-1,0.118097
+TikTok,engagement,short_video,engagement_rate,response,1,0.295243
+TikTok,engagement,short_video,ad_recall_rate,response,1,0.0
+TikTok,engagement,short_video,lp_view_rate,outcome,1,0.0
+TikTok,engagement,short_video,cvr,outcome,1,0.0
+TikTok,engagement,short_video,cpa,outcome,-1,0.0
+TikTok,engagement,short_video,frequency,context,-1,0.0
+TikTok,engagement,long_video,cpm,delivery,-1,0.050847
+TikTok,engagement,long_video,viewability,attention,1,0.0
+TikTok,engagement,long_video,hook_rate,attention,1,0.20339
+TikTok,engagement,long_video,view_rate,consumption,1,0.033898
+TikTok,engagement,long_video,hold_rate,consumption,1,0.023729
+TikTok,engagement,long_video,avg_watch_pct,consumption,1,0.027119
+TikTok,engagement,long_video,completion_rate,consumption,1,0.027119
+TikTok,engagement,long_video,cpv,consumption,-1,0.023729
+TikTok,engagement,long_video,cpcv,consumption,-1,0.0
+TikTok,engagement,long_video,ctr,response,1,0.196829
+TikTok,engagement,long_video,cpc,response,-1,0.118097
+TikTok,engagement,long_video,engagement_rate,response,1,0.295243
+TikTok,engagement,long_video,ad_recall_rate,response,1,0.0
+TikTok,engagement,long_video,lp_view_rate,outcome,1,0.0
+TikTok,engagement,long_video,cvr,outcome,1,0.0
+TikTok,engagement,long_video,cpa,outcome,-1,0.0
+TikTok,engagement,long_video,frequency,context,-1,0.0
+TikTok,clicks,carousel,cpm,delivery,-1,0.081918
+TikTok,clicks,carousel,viewability,attention,1,0.0
+TikTok,clicks,carousel,hook_rate,attention,1,0.0
+TikTok,clicks,carousel,view_rate,consumption,1,0.0
+TikTok,clicks,carousel,hold_rate,consumption,1,0.0
+TikTok,clicks,carousel,avg_watch_pct,consumption,1,0.0
+TikTok,clicks,carousel,completion_rate,consumption,1,0.0
+TikTok,clicks,carousel,cpv,consumption,-1,0.0
+TikTok,clicks,carousel,cpcv,consumption,-1,0.0
+TikTok,clicks,carousel,ctr,response,1,0.35
+TikTok,clicks,carousel,cpc,response,-1,0.34726
+TikTok,clicks,carousel,engagement_rate,response,1,0.138904
+TikTok,clicks,carousel,ad_recall_rate,response,1,0.0
+TikTok,clicks,carousel,lp_view_rate,outcome,1,0.081918
+TikTok,clicks,carousel,cvr,outcome,1,0.0
+TikTok,clicks,carousel,cpa,outcome,-1,0.0
+TikTok,clicks,carousel,frequency,context,-1,0.0
+TikTok,clicks,short_video,cpm,delivery,-1,0.057122
+TikTok,clicks,short_video,viewability,attention,1,0.0
+TikTok,clicks,short_video,hook_rate,attention,1,0.171365
+TikTok,clicks,short_video,view_rate,consumption,1,0.025387
+TikTok,clicks,short_video,hold_rate,consumption,1,0.0
+TikTok,clicks,short_video,avg_watch_pct,consumption,1,0.0
+TikTok,clicks,short_video,completion_rate,consumption,1,0.0
+TikTok,clicks,short_video,cpv,consumption,-1,0.0
+TikTok,clicks,short_video,cpcv,consumption,-1,0.0
+TikTok,clicks,short_video,ctr,response,1,0.35
+TikTok,clicks,short_video,cpc,response,-1,0.242146
+TikTok,clicks,short_video,engagement_rate,response,1,0.096858
+TikTok,clicks,short_video,ad_recall_rate,response,1,0.0
+TikTok,clicks,short_video,lp_view_rate,outcome,1,0.057122
+TikTok,clicks,short_video,cvr,outcome,1,0.0
+TikTok,clicks,short_video,cpa,outcome,-1,0.0
+TikTok,clicks,short_video,frequency,context,-1,0.0
+TikTok,clicks,long_video,cpm,delivery,-1,0.057122
+TikTok,clicks,long_video,viewability,attention,1,0.0
+TikTok,clicks,long_video,hook_rate,attention,1,0.171365
+TikTok,clicks,long_video,view_rate,consumption,1,0.025387
+TikTok,clicks,long_video,hold_rate,consumption,1,0.0
+TikTok,clicks,long_video,avg_watch_pct,consumption,1,0.0
+TikTok,clicks,long_video,completion_rate,consumption,1,0.0
+TikTok,clicks,long_video,cpv,consumption,-1,0.0
+TikTok,clicks,long_video,cpcv,consumption,-1,0.0
+TikTok,clicks,long_video,ctr,response,1,0.35
+TikTok,clicks,long_video,cpc,response,-1,0.242146
+TikTok,clicks,long_video,engagement_rate,response,1,0.096858
+TikTok,clicks,long_video,ad_recall_rate,response,1,0.0
+TikTok,clicks,long_video,lp_view_rate,outcome,1,0.057122
+TikTok,clicks,long_video,cvr,outcome,1,0.0
+TikTok,clicks,long_video,cpa,outcome,-1,0.0
+TikTok,clicks,long_video,frequency,context,-1,0.0
+TikTok,landing_page_views,carousel,cpm,delivery,-1,0.076552
+TikTok,landing_page_views,carousel,viewability,attention,1,0.0
+TikTok,landing_page_views,carousel,hook_rate,attention,1,0.0
+TikTok,landing_page_views,carousel,view_rate,consumption,1,0.0
+TikTok,landing_page_views,carousel,hold_rate,consumption,1,0.0
+TikTok,landing_page_views,carousel,avg_watch_pct,consumption,1,0.0
+TikTok,landing_page_views,carousel,completion_rate,consumption,1,0.0
+TikTok,landing_page_views,carousel,cpv,consumption,-1,0.0
+TikTok,landing_page_views,carousel,cpcv,consumption,-1,0.0
+TikTok,landing_page_views,carousel,ctr,response,1,0.35
+TikTok,landing_page_views,carousel,cpc,response,-1,0.111724
+TikTok,landing_page_views,carousel,engagement_rate,response,1,0.111724
+TikTok,landing_page_views,carousel,ad_recall_rate,response,1,0.0
+TikTok,landing_page_views,carousel,lp_view_rate,outcome,1,0.35
+TikTok,landing_page_views,carousel,cvr,outcome,1,0.0
+TikTok,landing_page_views,carousel,cpa,outcome,-1,0.0
+TikTok,landing_page_views,carousel,frequency,context,-1,0.0
+TikTok,landing_page_views,short_video,cpm,delivery,-1,0.052632
+TikTok,landing_page_views,short_video,viewability,attention,1,0.0
+TikTok,landing_page_views,short_video,hook_rate,attention,1,0.157895
+TikTok,landing_page_views,short_video,view_rate,consumption,1,0.0
+TikTok,landing_page_views,short_video,hold_rate,consumption,1,0.0
+TikTok,landing_page_views,short_video,avg_watch_pct,consumption,1,0.0
+TikTok,landing_page_views,short_video,completion_rate,consumption,1,0.0
+TikTok,landing_page_views,short_video,cpv,consumption,-1,0.0
+TikTok,landing_page_views,short_video,cpcv,consumption,-1,0.0
+TikTok,landing_page_views,short_video,ctr,response,1,0.320057
+TikTok,landing_page_views,short_video,cpc,response,-1,0.076814
+TikTok,landing_page_views,short_video,engagement_rate,response,1,0.076814
+TikTok,landing_page_views,short_video,ad_recall_rate,response,1,0.0
+TikTok,landing_page_views,short_video,lp_view_rate,outcome,1,0.315789
+TikTok,landing_page_views,short_video,cvr,outcome,1,0.0
+TikTok,landing_page_views,short_video,cpa,outcome,-1,0.0
+TikTok,landing_page_views,short_video,frequency,context,-1,0.0
+TikTok,landing_page_views,long_video,cpm,delivery,-1,0.052632
+TikTok,landing_page_views,long_video,viewability,attention,1,0.0
+TikTok,landing_page_views,long_video,hook_rate,attention,1,0.157895
+TikTok,landing_page_views,long_video,view_rate,consumption,1,0.0
+TikTok,landing_page_views,long_video,hold_rate,consumption,1,0.0
+TikTok,landing_page_views,long_video,avg_watch_pct,consumption,1,0.0
+TikTok,landing_page_views,long_video,completion_rate,consumption,1,0.0
+TikTok,landing_page_views,long_video,cpv,consumption,-1,0.0
+TikTok,landing_page_views,long_video,cpcv,consumption,-1,0.0
+TikTok,landing_page_views,long_video,ctr,response,1,0.320057
+TikTok,landing_page_views,long_video,cpc,response,-1,0.076814
+TikTok,landing_page_views,long_video,engagement_rate,response,1,0.076814
+TikTok,landing_page_views,long_video,ad_recall_rate,response,1,0.0
+TikTok,landing_page_views,long_video,lp_view_rate,outcome,1,0.315789
+TikTok,landing_page_views,long_video,cvr,outcome,1,0.0
+TikTok,landing_page_views,long_video,cpa,outcome,-1,0.0
+TikTok,landing_page_views,long_video,frequency,context,-1,0.0
+TikTok,leads,carousel,cpm,delivery,-1,0.058824
+TikTok,leads,carousel,viewability,attention,1,0.0
+TikTok,leads,carousel,hook_rate,attention,1,0.0
+TikTok,leads,carousel,view_rate,consumption,1,0.0
+TikTok,leads,carousel,hold_rate,consumption,1,0.0
+TikTok,leads,carousel,avg_watch_pct,consumption,1,0.0
+TikTok,leads,carousel,completion_rate,consumption,1,0.0
+TikTok,leads,carousel,cpv,consumption,-1,0.0
+TikTok,leads,carousel,cpcv,consumption,-1,0.0
+TikTok,leads,carousel,ctr,response,1,0.160428
+TikTok,leads,carousel,cpc,response,-1,0.096257
+TikTok,leads,carousel,engagement_rate,response,1,0.096257
+TikTok,leads,carousel,ad_recall_rate,response,1,0.0
+TikTok,leads,carousel,lp_view_rate,outcome,1,0.069204
+TikTok,leads,carousel,cvr,outcome,1,0.288351
+TikTok,leads,carousel,cpa,outcome,-1,0.230681
+TikTok,leads,carousel,frequency,context,-1,0.0
+TikTok,leads,short_video,cpm,delivery,-1,0.052632
+TikTok,leads,short_video,viewability,attention,1,0.0
+TikTok,leads,short_video,hook_rate,attention,1,0.105263
+TikTok,leads,short_video,view_rate,consumption,1,0.0
+TikTok,leads,short_video,hold_rate,consumption,1,0.0
+TikTok,leads,short_video,avg_watch_pct,consumption,1,0.0
+TikTok,leads,short_video,completion_rate,consumption,1,0.0
+TikTok,leads,short_video,cpv,consumption,-1,0.0
+TikTok,leads,short_video,cpcv,consumption,-1,0.0
+TikTok,leads,short_video,ctr,response,1,0.143541
+TikTok,leads,short_video,cpc,response,-1,0.086124
+TikTok,leads,short_video,engagement_rate,response,1,0.086124
+TikTok,leads,short_video,ad_recall_rate,response,1,0.0
+TikTok,leads,short_video,lp_view_rate,outcome,1,0.06192
+TikTok,leads,short_video,cvr,outcome,1,0.257998
+TikTok,leads,short_video,cpa,outcome,-1,0.206398
+TikTok,leads,short_video,frequency,context,-1,0.0
+TikTok,leads,long_video,cpm,delivery,-1,0.052632
+TikTok,leads,long_video,viewability,attention,1,0.0
+TikTok,leads,long_video,hook_rate,attention,1,0.105263
+TikTok,leads,long_video,view_rate,consumption,1,0.0
+TikTok,leads,long_video,hold_rate,consumption,1,0.0
+TikTok,leads,long_video,avg_watch_pct,consumption,1,0.0
+TikTok,leads,long_video,completion_rate,consumption,1,0.0
+TikTok,leads,long_video,cpv,consumption,-1,0.0
+TikTok,leads,long_video,cpcv,consumption,-1,0.0
+TikTok,leads,long_video,ctr,response,1,0.143541
+TikTok,leads,long_video,cpc,response,-1,0.086124
+TikTok,leads,long_video,engagement_rate,response,1,0.086124
+TikTok,leads,long_video,ad_recall_rate,response,1,0.0
+TikTok,leads,long_video,lp_view_rate,outcome,1,0.06192
+TikTok,leads,long_video,cvr,outcome,1,0.257998
+TikTok,leads,long_video,cpa,outcome,-1,0.206398
+TikTok,leads,long_video,frequency,context,-1,0.0
+TikTok,purchases,carousel,cpm,delivery,-1,0.058824
+TikTok,purchases,carousel,viewability,attention,1,0.0
+TikTok,purchases,carousel,hook_rate,attention,1,0.0
+TikTok,purchases,carousel,view_rate,consumption,1,0.0
+TikTok,purchases,carousel,hold_rate,consumption,1,0.0
+TikTok,purchases,carousel,avg_watch_pct,consumption,1,0.0
+TikTok,purchases,carousel,completion_rate,consumption,1,0.0
+TikTok,purchases,carousel,cpv,consumption,-1,0.0
+TikTok,purchases,carousel,cpcv,consumption,-1,0.0
+TikTok,purchases,carousel,ctr,response,1,0.13369
+TikTok,purchases,carousel,cpc,response,-1,0.080214
+TikTok,purchases,carousel,engagement_rate,response,1,0.080214
+TikTok,purchases,carousel,ad_recall_rate,response,1,0.0
+TikTok,purchases,carousel,lp_view_rate,outcome,1,0.076125
+TikTok,purchases,carousel,cvr,outcome,1,0.317186
+TikTok,purchases,carousel,cpa,outcome,-1,0.253749
+TikTok,purchases,carousel,frequency,context,-1,0.0
+TikTok,purchases,short_video,cpm,delivery,-1,0.052632
+TikTok,purchases,short_video,viewability,attention,1,0.0
+TikTok,purchases,short_video,hook_rate,attention,1,0.105263
+TikTok,purchases,short_video,view_rate,consumption,1,0.0
+TikTok,purchases,short_video,hold_rate,consumption,1,0.0
+TikTok,purchases,short_video,avg_watch_pct,consumption,1,0.0
+TikTok,purchases,short_video,completion_rate,consumption,1,0.0
+TikTok,purchases,short_video,cpv,consumption,-1,0.0
+TikTok,purchases,short_video,cpcv,consumption,-1,0.0
+TikTok,purchases,short_video,ctr,response,1,0.119617
+TikTok,purchases,short_video,cpc,response,-1,0.07177
+TikTok,purchases,short_video,engagement_rate,response,1,0.07177
+TikTok,purchases,short_video,ad_recall_rate,response,1,0.0
+TikTok,purchases,short_video,lp_view_rate,outcome,1,0.068111
+TikTok,purchases,short_video,cvr,outcome,1,0.283798
+TikTok,purchases,short_video,cpa,outcome,-1,0.227038
+TikTok,purchases,short_video,frequency,context,-1,0.0
+TikTok,purchases,long_video,cpm,delivery,-1,0.052632
+TikTok,purchases,long_video,viewability,attention,1,0.0
+TikTok,purchases,long_video,hook_rate,attention,1,0.105263
+TikTok,purchases,long_video,view_rate,consumption,1,0.0
+TikTok,purchases,long_video,hold_rate,consumption,1,0.0
+TikTok,purchases,long_video,avg_watch_pct,consumption,1,0.0
+TikTok,purchases,long_video,completion_rate,consumption,1,0.0
+TikTok,purchases,long_video,cpv,consumption,-1,0.0
+TikTok,purchases,long_video,cpcv,consumption,-1,0.0
+TikTok,purchases,long_video,ctr,response,1,0.119617
+TikTok,purchases,long_video,cpc,response,-1,0.07177
+TikTok,purchases,long_video,engagement_rate,response,1,0.07177
+TikTok,purchases,long_video,ad_recall_rate,response,1,0.0
+TikTok,purchases,long_video,lp_view_rate,outcome,1,0.068111
+TikTok,purchases,long_video,cvr,outcome,1,0.283798
+TikTok,purchases,long_video,cpa,outcome,-1,0.227038
+TikTok,purchases,long_video,frequency,context,-1,0.0
+DV360,reach,static_image,cpm,delivery,-1,0.35
+DV360,reach,static_image,viewability,attention,1,0.35
+DV360,reach,static_image,hook_rate,attention,1,0.0
+DV360,reach,static_image,view_rate,consumption,1,0.0
+DV360,reach,static_image,hold_rate,consumption,1,0.0
+DV360,reach,static_image,avg_watch_pct,consumption,1,0.0
+DV360,reach,static_image,completion_rate,consumption,1,0.0
+DV360,reach,static_image,cpv,consumption,-1,0.0
+DV360,reach,static_image,cpcv,consumption,-1,0.0
+DV360,reach,static_image,ctr,response,1,0.1875
+DV360,reach,static_image,cpc,response,-1,0.1125
+DV360,reach,static_image,engagement_rate,response,1,0.0
+DV360,reach,static_image,ad_recall_rate,response,1,0.0
+DV360,reach,static_image,lp_view_rate,outcome,1,0.0
+DV360,reach,static_image,cvr,outcome,1,0.0
+DV360,reach,static_image,cpa,outcome,-1,0.0
+DV360,reach,static_image,frequency,context,-1,0.0
+DV360,reach,html5_banner,cpm,delivery,-1,0.35
+DV360,reach,html5_banner,viewability,attention,1,0.35
+DV360,reach,html5_banner,hook_rate,attention,1,0.0
+DV360,reach,html5_banner,view_rate,consumption,1,0.0
+DV360,reach,html5_banner,hold_rate,consumption,1,0.0
+DV360,reach,html5_banner,avg_watch_pct,consumption,1,0.0
+DV360,reach,html5_banner,completion_rate,consumption,1,0.0
+DV360,reach,html5_banner,cpv,consumption,-1,0.0
+DV360,reach,html5_banner,cpcv,consumption,-1,0.0
+DV360,reach,html5_banner,ctr,response,1,0.1875
+DV360,reach,html5_banner,cpc,response,-1,0.1125
+DV360,reach,html5_banner,engagement_rate,response,1,0.0
+DV360,reach,html5_banner,ad_recall_rate,response,1,0.0
+DV360,reach,html5_banner,lp_view_rate,outcome,1,0.0
+DV360,reach,html5_banner,cvr,outcome,1,0.0
+DV360,reach,html5_banner,cpa,outcome,-1,0.0
+DV360,reach,html5_banner,frequency,context,-1,0.0
+DV360,reach,short_video,cpm,delivery,-1,0.3
+DV360,reach,short_video,viewability,attention,1,0.133333
+DV360,reach,short_video,hook_rate,attention,1,0.166667
+DV360,reach,short_video,view_rate,consumption,1,0.044444
+DV360,reach,short_video,hold_rate,consumption,1,0.031111
+DV360,reach,short_video,avg_watch_pct,consumption,1,0.035556
+DV360,reach,short_video,completion_rate,consumption,1,0.035556
+DV360,reach,short_video,cpv,consumption,-1,0.031111
+DV360,reach,short_video,cpcv,consumption,-1,0.022222
+DV360,reach,short_video,ctr,response,1,0.125
+DV360,reach,short_video,cpc,response,-1,0.075
+DV360,reach,short_video,engagement_rate,response,1,0.0
+DV360,reach,short_video,ad_recall_rate,response,1,0.0
+DV360,reach,short_video,lp_view_rate,outcome,1,0.0
+DV360,reach,short_video,cvr,outcome,1,0.0
+DV360,reach,short_video,cpa,outcome,-1,0.0
+DV360,reach,short_video,frequency,context,-1,0.0
+DV360,reach,long_video,cpm,delivery,-1,0.3
+DV360,reach,long_video,viewability,attention,1,0.133333
+DV360,reach,long_video,hook_rate,attention,1,0.166667
+DV360,reach,long_video,view_rate,consumption,1,0.044444
+DV360,reach,long_video,hold_rate,consumption,1,0.031111
+DV360,reach,long_video,avg_watch_pct,consumption,1,0.035556
+DV360,reach,long_video,completion_rate,consumption,1,0.035556
+DV360,reach,long_video,cpv,consumption,-1,0.031111
+DV360,reach,long_video,cpcv,consumption,-1,0.022222
+DV360,reach,long_video,ctr,response,1,0.125
+DV360,reach,long_video,cpc,response,-1,0.075
+DV360,reach,long_video,engagement_rate,response,1,0.0
+DV360,reach,long_video,ad_recall_rate,response,1,0.0
+DV360,reach,long_video,lp_view_rate,outcome,1,0.0
+DV360,reach,long_video,cvr,outcome,1,0.0
+DV360,reach,long_video,cpa,outcome,-1,0.0
+DV360,reach,long_video,frequency,context,-1,0.0
+DV360,reach,bumper,cpm,delivery,-1,0.35
+DV360,reach,bumper,viewability,attention,1,0.35
+DV360,reach,bumper,hook_rate,attention,1,0.0
+DV360,reach,bumper,view_rate,consumption,1,0.0
+DV360,reach,bumper,hold_rate,consumption,1,0.0
+DV360,reach,bumper,avg_watch_pct,consumption,1,0.0
+DV360,reach,bumper,completion_rate,consumption,1,0.0
+DV360,reach,bumper,cpv,consumption,-1,0.0
+DV360,reach,bumper,cpcv,consumption,-1,0.0
+DV360,reach,bumper,ctr,response,1,0.1875
+DV360,reach,bumper,cpc,response,-1,0.1125
+DV360,reach,bumper,engagement_rate,response,1,0.0
+DV360,reach,bumper,ad_recall_rate,response,1,0.0
+DV360,reach,bumper,lp_view_rate,outcome,1,0.0
+DV360,reach,bumper,cvr,outcome,1,0.0
+DV360,reach,bumper,cpa,outcome,-1,0.0
+DV360,reach,bumper,frequency,context,-1,0.0
+DV360,viewable_impr,static_image,cpm,delivery,-1,0.35
+DV360,viewable_impr,static_image,viewability,attention,1,0.35
+DV360,viewable_impr,static_image,hook_rate,attention,1,0.0
+DV360,viewable_impr,static_image,view_rate,consumption,1,0.0
+DV360,viewable_impr,static_image,hold_rate,consumption,1,0.0
+DV360,viewable_impr,static_image,avg_watch_pct,consumption,1,0.0
+DV360,viewable_impr,static_image,completion_rate,consumption,1,0.0
+DV360,viewable_impr,static_image,cpv,consumption,-1,0.0
+DV360,viewable_impr,static_image,cpcv,consumption,-1,0.0
+DV360,viewable_impr,static_image,ctr,response,1,0.1875
+DV360,viewable_impr,static_image,cpc,response,-1,0.1125
+DV360,viewable_impr,static_image,engagement_rate,response,1,0.0
+DV360,viewable_impr,static_image,ad_recall_rate,response,1,0.0
+DV360,viewable_impr,static_image,lp_view_rate,outcome,1,0.0
+DV360,viewable_impr,static_image,cvr,outcome,1,0.0
+DV360,viewable_impr,static_image,cpa,outcome,-1,0.0
+DV360,viewable_impr,static_image,frequency,context,-1,0.0
+DV360,viewable_impr,html5_banner,cpm,delivery,-1,0.35
+DV360,viewable_impr,html5_banner,viewability,attention,1,0.35
+DV360,viewable_impr,html5_banner,hook_rate,attention,1,0.0
+DV360,viewable_impr,html5_banner,view_rate,consumption,1,0.0
+DV360,viewable_impr,html5_banner,hold_rate,consumption,1,0.0
+DV360,viewable_impr,html5_banner,avg_watch_pct,consumption,1,0.0
+DV360,viewable_impr,html5_banner,completion_rate,consumption,1,0.0
+DV360,viewable_impr,html5_banner,cpv,consumption,-1,0.0
+DV360,viewable_impr,html5_banner,cpcv,consumption,-1,0.0
+DV360,viewable_impr,html5_banner,ctr,response,1,0.1875
+DV360,viewable_impr,html5_banner,cpc,response,-1,0.1125
+DV360,viewable_impr,html5_banner,engagement_rate,response,1,0.0
+DV360,viewable_impr,html5_banner,ad_recall_rate,response,1,0.0
+DV360,viewable_impr,html5_banner,lp_view_rate,outcome,1,0.0
+DV360,viewable_impr,html5_banner,cvr,outcome,1,0.0
+DV360,viewable_impr,html5_banner,cpa,outcome,-1,0.0
+DV360,viewable_impr,html5_banner,frequency,context,-1,0.0
+DV360,viewable_impr,short_video,cpm,delivery,-1,0.20339
+DV360,viewable_impr,short_video,viewability,attention,1,0.338983
+DV360,viewable_impr,short_video,hook_rate,attention,1,0.169492
+DV360,viewable_impr,short_video,view_rate,consumption,1,0.033898
+DV360,viewable_impr,short_video,hold_rate,consumption,1,0.023729
+DV360,viewable_impr,short_video,avg_watch_pct,consumption,1,0.027119
+DV360,viewable_impr,short_video,completion_rate,consumption,1,0.027119
+DV360,viewable_impr,short_video,cpv,consumption,-1,0.023729
+DV360,viewable_impr,short_video,cpcv,consumption,-1,0.0
+DV360,viewable_impr,short_video,ctr,response,1,0.095339
+DV360,viewable_impr,short_video,cpc,response,-1,0.057203
+DV360,viewable_impr,short_video,engagement_rate,response,1,0.0
+DV360,viewable_impr,short_video,ad_recall_rate,response,1,0.0
+DV360,viewable_impr,short_video,lp_view_rate,outcome,1,0.0
+DV360,viewable_impr,short_video,cvr,outcome,1,0.0
+DV360,viewable_impr,short_video,cpa,outcome,-1,0.0
+DV360,viewable_impr,short_video,frequency,context,-1,0.0
+DV360,viewable_impr,long_video,cpm,delivery,-1,0.20339
+DV360,viewable_impr,long_video,viewability,attention,1,0.338983
+DV360,viewable_impr,long_video,hook_rate,attention,1,0.169492
+DV360,viewable_impr,long_video,view_rate,consumption,1,0.033898
+DV360,viewable_impr,long_video,hold_rate,consumption,1,0.023729
+DV360,viewable_impr,long_video,avg_watch_pct,consumption,1,0.027119
+DV360,viewable_impr,long_video,completion_rate,consumption,1,0.027119
+DV360,viewable_impr,long_video,cpv,consumption,-1,0.023729
+DV360,viewable_impr,long_video,cpcv,consumption,-1,0.0
+DV360,viewable_impr,long_video,ctr,response,1,0.095339
+DV360,viewable_impr,long_video,cpc,response,-1,0.057203
+DV360,viewable_impr,long_video,engagement_rate,response,1,0.0
+DV360,viewable_impr,long_video,ad_recall_rate,response,1,0.0
+DV360,viewable_impr,long_video,lp_view_rate,outcome,1,0.0
+DV360,viewable_impr,long_video,cvr,outcome,1,0.0
+DV360,viewable_impr,long_video,cpa,outcome,-1,0.0
+DV360,viewable_impr,long_video,frequency,context,-1,0.0
+DV360,viewable_impr,bumper,cpm,delivery,-1,0.35
+DV360,viewable_impr,bumper,viewability,attention,1,0.35
+DV360,viewable_impr,bumper,hook_rate,attention,1,0.0
+DV360,viewable_impr,bumper,view_rate,consumption,1,0.0
+DV360,viewable_impr,bumper,hold_rate,consumption,1,0.0
+DV360,viewable_impr,bumper,avg_watch_pct,consumption,1,0.0
+DV360,viewable_impr,bumper,completion_rate,consumption,1,0.0
+DV360,viewable_impr,bumper,cpv,consumption,-1,0.0
+DV360,viewable_impr,bumper,cpcv,consumption,-1,0.0
+DV360,viewable_impr,bumper,ctr,response,1,0.1875
+DV360,viewable_impr,bumper,cpc,response,-1,0.1125
+DV360,viewable_impr,bumper,engagement_rate,response,1,0.0
+DV360,viewable_impr,bumper,ad_recall_rate,response,1,0.0
+DV360,viewable_impr,bumper,lp_view_rate,outcome,1,0.0
+DV360,viewable_impr,bumper,cvr,outcome,1,0.0
+DV360,viewable_impr,bumper,cpa,outcome,-1,0.0
+DV360,viewable_impr,bumper,frequency,context,-1,0.0
+DV360,video_views,short_video,cpm,delivery,-1,0.1
+DV360,video_views,short_video,viewability,attention,1,0.088889
+DV360,video_views,short_video,hook_rate,attention,1,0.111111
+DV360,video_views,short_video,view_rate,consumption,1,0.195035
+DV360,video_views,short_video,hold_rate,consumption,1,0.05461
+DV360,video_views,short_video,avg_watch_pct,consumption,1,0.062411
+DV360,video_views,short_video,completion_rate,consumption,1,0.062411
+DV360,video_views,short_video,cpv,consumption,-1,0.136525
+DV360,video_views,short_video,cpcv,consumption,-1,0.039007
+DV360,video_views,short_video,ctr,response,1,0.09375
+DV360,video_views,short_video,cpc,response,-1,0.05625
+DV360,video_views,short_video,engagement_rate,response,1,0.0
+DV360,video_views,short_video,ad_recall_rate,response,1,0.0
+DV360,video_views,short_video,lp_view_rate,outcome,1,0.0
+DV360,video_views,short_video,cvr,outcome,1,0.0
+DV360,video_views,short_video,cpa,outcome,-1,0.0
+DV360,video_views,short_video,frequency,context,-1,0.0
+DV360,video_views,long_video,cpm,delivery,-1,0.1
+DV360,video_views,long_video,viewability,attention,1,0.088889
+DV360,video_views,long_video,hook_rate,attention,1,0.111111
+DV360,video_views,long_video,view_rate,consumption,1,0.195035
+DV360,video_views,long_video,hold_rate,consumption,1,0.05461
+DV360,video_views,long_video,avg_watch_pct,consumption,1,0.062411
+DV360,video_views,long_video,completion_rate,consumption,1,0.062411
+DV360,video_views,long_video,cpv,consumption,-1,0.136525
+DV360,video_views,long_video,cpcv,consumption,-1,0.039007
+DV360,video_views,long_video,ctr,response,1,0.09375
+DV360,video_views,long_video,cpc,response,-1,0.05625
+DV360,video_views,long_video,engagement_rate,response,1,0.0
+DV360,video_views,long_video,ad_recall_rate,response,1,0.0
+DV360,video_views,long_video,lp_view_rate,outcome,1,0.0
+DV360,video_views,long_video,cvr,outcome,1,0.0
+DV360,video_views,long_video,cpa,outcome,-1,0.0
+DV360,video_views,long_video,frequency,context,-1,0.0
+DV360,completed_views,short_video,cpm,delivery,-1,0.1
+DV360,completed_views,short_video,viewability,attention,1,0.066667
+DV360,completed_views,short_video,hook_rate,attention,1,0.083333
+DV360,completed_views,short_video,view_rate,consumption,1,0.093023
+DV360,completed_views,short_video,hold_rate,consumption,1,0.065116
+DV360,completed_views,short_video,avg_watch_pct,consumption,1,0.074419
+DV360,completed_views,short_video,completion_rate,consumption,1,0.186047
+DV360,completed_views,short_video,cpv,consumption,-1,0.065116
+DV360,completed_views,short_video,cpcv,consumption,-1,0.116279
+DV360,completed_views,short_video,ctr,response,1,0.09375
+DV360,completed_views,short_video,cpc,response,-1,0.05625
+DV360,completed_views,short_video,engagement_rate,response,1,0.0
+DV360,completed_views,short_video,ad_recall_rate,response,1,0.0
+DV360,completed_views,short_video,lp_view_rate,outcome,1,0.0
+DV360,completed_views,short_video,cvr,outcome,1,0.0
+DV360,completed_views,short_video,cpa,outcome,-1,0.0
+DV360,completed_views,short_video,frequency,context,-1,0.0
+DV360,completed_views,long_video,cpm,delivery,-1,0.1
+DV360,completed_views,long_video,viewability,attention,1,0.066667
+DV360,completed_views,long_video,hook_rate,attention,1,0.083333
+DV360,completed_views,long_video,view_rate,consumption,1,0.093023
+DV360,completed_views,long_video,hold_rate,consumption,1,0.065116
+DV360,completed_views,long_video,avg_watch_pct,consumption,1,0.074419
+DV360,completed_views,long_video,completion_rate,consumption,1,0.186047
+DV360,completed_views,long_video,cpv,consumption,-1,0.065116
+DV360,completed_views,long_video,cpcv,consumption,-1,0.116279
+DV360,completed_views,long_video,ctr,response,1,0.09375
+DV360,completed_views,long_video,cpc,response,-1,0.05625
+DV360,completed_views,long_video,engagement_rate,response,1,0.0
+DV360,completed_views,long_video,ad_recall_rate,response,1,0.0
+DV360,completed_views,long_video,lp_view_rate,outcome,1,0.0
+DV360,completed_views,long_video,cvr,outcome,1,0.0
+DV360,completed_views,long_video,cpa,outcome,-1,0.0
+DV360,completed_views,long_video,frequency,context,-1,0.0
+DV360,clicks,static_image,cpm,delivery,-1,0.065823
+DV360,clicks,static_image,viewability,attention,1,0.197468
+DV360,clicks,static_image,hook_rate,attention,1,0.0
+DV360,clicks,static_image,view_rate,consumption,1,0.0
+DV360,clicks,static_image,hold_rate,consumption,1,0.0
+DV360,clicks,static_image,avg_watch_pct,consumption,1,0.0
+DV360,clicks,static_image,completion_rate,consumption,1,0.0
+DV360,clicks,static_image,cpv,consumption,-1,0.0
+DV360,clicks,static_image,cpcv,consumption,-1,0.0
+DV360,clicks,static_image,ctr,response,1,0.35
+DV360,clicks,static_image,cpc,response,-1,0.320886
+DV360,clicks,static_image,engagement_rate,response,1,0.0
+DV360,clicks,static_image,ad_recall_rate,response,1,0.0
+DV360,clicks,static_image,lp_view_rate,outcome,1,0.065823
+DV360,clicks,static_image,cvr,outcome,1,0.0
+DV360,clicks,static_image,cpa,outcome,-1,0.0
+DV360,clicks,static_image,frequency,context,-1,0.0
+DV360,clicks,html5_banner,cpm,delivery,-1,0.065823
+DV360,clicks,html5_banner,viewability,attention,1,0.197468
+DV360,clicks,html5_banner,hook_rate,attention,1,0.0
+DV360,clicks,html5_banner,view_rate,consumption,1,0.0
+DV360,clicks,html5_banner,hold_rate,consumption,1,0.0
+DV360,clicks,html5_banner,avg_watch_pct,consumption,1,0.0
+DV360,clicks,html5_banner,completion_rate,consumption,1,0.0
+DV360,clicks,html5_banner,cpv,consumption,-1,0.0
+DV360,clicks,html5_banner,cpcv,consumption,-1,0.0
+DV360,clicks,html5_banner,ctr,response,1,0.35
+DV360,clicks,html5_banner,cpc,response,-1,0.320886
+DV360,clicks,html5_banner,engagement_rate,response,1,0.0
+DV360,clicks,html5_banner,ad_recall_rate,response,1,0.0
+DV360,clicks,html5_banner,lp_view_rate,outcome,1,0.065823
+DV360,clicks,html5_banner,cvr,outcome,1,0.0
+DV360,clicks,html5_banner,cpa,outcome,-1,0.0
+DV360,clicks,html5_banner,frequency,context,-1,0.0
+DV360,clicks,short_video,cpm,delivery,-1,0.062988
+DV360,clicks,short_video,viewability,attention,1,0.083984
+DV360,clicks,short_video,hook_rate,attention,1,0.10498
+DV360,clicks,short_video,view_rate,consumption,1,0.027995
+DV360,clicks,short_video,hold_rate,consumption,1,0.0
+DV360,clicks,short_video,avg_watch_pct,consumption,1,0.0
+DV360,clicks,short_video,completion_rate,consumption,1,0.0
+DV360,clicks,short_video,cpv,consumption,-1,0.0
+DV360,clicks,short_video,cpcv,consumption,-1,0.0
+DV360,clicks,short_video,ctr,response,1,0.35
+DV360,clicks,short_video,cpc,response,-1,0.307066
+DV360,clicks,short_video,engagement_rate,response,1,0.0
+DV360,clicks,short_video,ad_recall_rate,response,1,0.0
+DV360,clicks,short_video,lp_view_rate,outcome,1,0.062988
+DV360,clicks,short_video,cvr,outcome,1,0.0
+DV360,clicks,short_video,cpa,outcome,-1,0.0
+DV360,clicks,short_video,frequency,context,-1,0.0
+DV360,clicks,long_video,cpm,delivery,-1,0.062988
+DV360,clicks,long_video,viewability,attention,1,0.083984
+DV360,clicks,long_video,hook_rate,attention,1,0.10498
+DV360,clicks,long_video,view_rate,consumption,1,0.027995
+DV360,clicks,long_video,hold_rate,consumption,1,0.0
+DV360,clicks,long_video,avg_watch_pct,consumption,1,0.0
+DV360,clicks,long_video,completion_rate,consumption,1,0.0
+DV360,clicks,long_video,cpv,consumption,-1,0.0
+DV360,clicks,long_video,cpcv,consumption,-1,0.0
+DV360,clicks,long_video,ctr,response,1,0.35
+DV360,clicks,long_video,cpc,response,-1,0.307066
+DV360,clicks,long_video,engagement_rate,response,1,0.0
+DV360,clicks,long_video,ad_recall_rate,response,1,0.0
+DV360,clicks,long_video,lp_view_rate,outcome,1,0.062988
+DV360,clicks,long_video,cvr,outcome,1,0.0
+DV360,clicks,long_video,cpa,outcome,-1,0.0
+DV360,clicks,long_video,frequency,context,-1,0.0
+DV360,landing_page_views,static_image,cpm,delivery,-1,0.055357
+DV360,landing_page_views,static_image,viewability,attention,1,0.166071
+DV360,landing_page_views,static_image,hook_rate,attention,1,0.0
+DV360,landing_page_views,static_image,view_rate,consumption,1,0.0
+DV360,landing_page_views,static_image,hold_rate,consumption,1,0.0
+DV360,landing_page_views,static_image,avg_watch_pct,consumption,1,0.0
+DV360,landing_page_views,static_image,completion_rate,consumption,1,0.0
+DV360,landing_page_views,static_image,cpv,consumption,-1,0.0
+DV360,landing_page_views,static_image,cpcv,consumption,-1,0.0
+DV360,landing_page_views,static_image,ctr,response,1,0.35
+DV360,landing_page_views,static_image,cpc,response,-1,0.096429
+DV360,landing_page_views,static_image,engagement_rate,response,1,0.0
+DV360,landing_page_views,static_image,ad_recall_rate,response,1,0.0
+DV360,landing_page_views,static_image,lp_view_rate,outcome,1,0.332143
+DV360,landing_page_views,static_image,cvr,outcome,1,0.0
+DV360,landing_page_views,static_image,cpa,outcome,-1,0.0
+DV360,landing_page_views,static_image,frequency,context,-1,0.0
+DV360,landing_page_views,html5_banner,cpm,delivery,-1,0.055357
+DV360,landing_page_views,html5_banner,viewability,attention,1,0.166071
+DV360,landing_page_views,html5_banner,hook_rate,attention,1,0.0
+DV360,landing_page_views,html5_banner,view_rate,consumption,1,0.0
+DV360,landing_page_views,html5_banner,hold_rate,consumption,1,0.0
+DV360,landing_page_views,html5_banner,avg_watch_pct,consumption,1,0.0
+DV360,landing_page_views,html5_banner,completion_rate,consumption,1,0.0
+DV360,landing_page_views,html5_banner,cpv,consumption,-1,0.0
+DV360,landing_page_views,html5_banner,cpcv,consumption,-1,0.0
+DV360,landing_page_views,html5_banner,ctr,response,1,0.35
+DV360,landing_page_views,html5_banner,cpc,response,-1,0.096429
+DV360,landing_page_views,html5_banner,engagement_rate,response,1,0.0
+DV360,landing_page_views,html5_banner,ad_recall_rate,response,1,0.0
+DV360,landing_page_views,html5_banner,lp_view_rate,outcome,1,0.332143
+DV360,landing_page_views,html5_banner,cvr,outcome,1,0.0
+DV360,landing_page_views,html5_banner,cpa,outcome,-1,0.0
+DV360,landing_page_views,html5_banner,frequency,context,-1,0.0
+DV360,landing_page_views,short_video,cpm,delivery,-1,0.055357
+DV360,landing_page_views,short_video,viewability,attention,1,0.07381
+DV360,landing_page_views,short_video,hook_rate,attention,1,0.092262
+DV360,landing_page_views,short_video,view_rate,consumption,1,0.0
+DV360,landing_page_views,short_video,hold_rate,consumption,1,0.0
+DV360,landing_page_views,short_video,avg_watch_pct,consumption,1,0.0
+DV360,landing_page_views,short_video,completion_rate,consumption,1,0.0
+DV360,landing_page_views,short_video,cpv,consumption,-1,0.0
+DV360,landing_page_views,short_video,cpcv,consumption,-1,0.0
+DV360,landing_page_views,short_video,ctr,response,1,0.35
+DV360,landing_page_views,short_video,cpc,response,-1,0.096429
+DV360,landing_page_views,short_video,engagement_rate,response,1,0.0
+DV360,landing_page_views,short_video,ad_recall_rate,response,1,0.0
+DV360,landing_page_views,short_video,lp_view_rate,outcome,1,0.332143
+DV360,landing_page_views,short_video,cvr,outcome,1,0.0
+DV360,landing_page_views,short_video,cpa,outcome,-1,0.0
+DV360,landing_page_views,short_video,frequency,context,-1,0.0
+DV360,landing_page_views,long_video,cpm,delivery,-1,0.055357
+DV360,landing_page_views,long_video,viewability,attention,1,0.07381
+DV360,landing_page_views,long_video,hook_rate,attention,1,0.092262
+DV360,landing_page_views,long_video,view_rate,consumption,1,0.0
+DV360,landing_page_views,long_video,hold_rate,consumption,1,0.0
+DV360,landing_page_views,long_video,avg_watch_pct,consumption,1,0.0
+DV360,landing_page_views,long_video,completion_rate,consumption,1,0.0
+DV360,landing_page_views,long_video,cpv,consumption,-1,0.0
+DV360,landing_page_views,long_video,cpcv,consumption,-1,0.0
+DV360,landing_page_views,long_video,ctr,response,1,0.35
+DV360,landing_page_views,long_video,cpc,response,-1,0.096429
+DV360,landing_page_views,long_video,engagement_rate,response,1,0.0
+DV360,landing_page_views,long_video,ad_recall_rate,response,1,0.0
+DV360,landing_page_views,long_video,lp_view_rate,outcome,1,0.332143
+DV360,landing_page_views,long_video,cvr,outcome,1,0.0
+DV360,landing_page_views,long_video,cpa,outcome,-1,0.0
+DV360,landing_page_views,long_video,frequency,context,-1,0.0
+DV360,leads,static_image,cpm,delivery,-1,0.052632
+DV360,leads,static_image,viewability,attention,1,0.105263
+DV360,leads,static_image,hook_rate,attention,1,0.0
+DV360,leads,static_image,view_rate,consumption,1,0.0
+DV360,leads,static_image,hold_rate,consumption,1,0.0
+DV360,leads,static_image,avg_watch_pct,consumption,1,0.0
+DV360,leads,static_image,completion_rate,consumption,1,0.0
+DV360,leads,static_image,cpv,consumption,-1,0.0
+DV360,leads,static_image,cpcv,consumption,-1,0.0
+DV360,leads,static_image,ctr,response,1,0.197368
+DV360,leads,static_image,cpc,response,-1,0.118421
+DV360,leads,static_image,engagement_rate,response,1,0.0
+DV360,leads,static_image,ad_recall_rate,response,1,0.0
+DV360,leads,static_image,lp_view_rate,outcome,1,0.06192
+DV360,leads,static_image,cvr,outcome,1,0.257998
+DV360,leads,static_image,cpa,outcome,-1,0.206398
+DV360,leads,static_image,frequency,context,-1,0.0
+DV360,leads,html5_banner,cpm,delivery,-1,0.052632
+DV360,leads,html5_banner,viewability,attention,1,0.105263
+DV360,leads,html5_banner,hook_rate,attention,1,0.0
+DV360,leads,html5_banner,view_rate,consumption,1,0.0
+DV360,leads,html5_banner,hold_rate,consumption,1,0.0
+DV360,leads,html5_banner,avg_watch_pct,consumption,1,0.0
+DV360,leads,html5_banner,completion_rate,consumption,1,0.0
+DV360,leads,html5_banner,cpv,consumption,-1,0.0
+DV360,leads,html5_banner,cpcv,consumption,-1,0.0
+DV360,leads,html5_banner,ctr,response,1,0.197368
+DV360,leads,html5_banner,cpc,response,-1,0.118421
+DV360,leads,html5_banner,engagement_rate,response,1,0.0
+DV360,leads,html5_banner,ad_recall_rate,response,1,0.0
+DV360,leads,html5_banner,lp_view_rate,outcome,1,0.06192
+DV360,leads,html5_banner,cvr,outcome,1,0.257998
+DV360,leads,html5_banner,cpa,outcome,-1,0.206398
+DV360,leads,html5_banner,frequency,context,-1,0.0
+DV360,leads,short_video,cpm,delivery,-1,0.052632
+DV360,leads,short_video,viewability,attention,1,0.046784
+DV360,leads,short_video,hook_rate,attention,1,0.05848
+DV360,leads,short_video,view_rate,consumption,1,0.0
+DV360,leads,short_video,hold_rate,consumption,1,0.0
+DV360,leads,short_video,avg_watch_pct,consumption,1,0.0
+DV360,leads,short_video,completion_rate,consumption,1,0.0
+DV360,leads,short_video,cpv,consumption,-1,0.0
+DV360,leads,short_video,cpcv,consumption,-1,0.0
+DV360,leads,short_video,ctr,response,1,0.197368
+DV360,leads,short_video,cpc,response,-1,0.118421
+DV360,leads,short_video,engagement_rate,response,1,0.0
+DV360,leads,short_video,ad_recall_rate,response,1,0.0
+DV360,leads,short_video,lp_view_rate,outcome,1,0.06192
+DV360,leads,short_video,cvr,outcome,1,0.257998
+DV360,leads,short_video,cpa,outcome,-1,0.206398
+DV360,leads,short_video,frequency,context,-1,0.0
+DV360,leads,long_video,cpm,delivery,-1,0.052632
+DV360,leads,long_video,viewability,attention,1,0.046784
+DV360,leads,long_video,hook_rate,attention,1,0.05848
+DV360,leads,long_video,view_rate,consumption,1,0.0
+DV360,leads,long_video,hold_rate,consumption,1,0.0
+DV360,leads,long_video,avg_watch_pct,consumption,1,0.0
+DV360,leads,long_video,completion_rate,consumption,1,0.0
+DV360,leads,long_video,cpv,consumption,-1,0.0
+DV360,leads,long_video,cpcv,consumption,-1,0.0
+DV360,leads,long_video,ctr,response,1,0.197368
+DV360,leads,long_video,cpc,response,-1,0.118421
+DV360,leads,long_video,engagement_rate,response,1,0.0
+DV360,leads,long_video,ad_recall_rate,response,1,0.0
+DV360,leads,long_video,lp_view_rate,outcome,1,0.06192
+DV360,leads,long_video,cvr,outcome,1,0.257998
+DV360,leads,long_video,cpa,outcome,-1,0.206398
+DV360,leads,long_video,frequency,context,-1,0.0
+DV360,purchases,static_image,cpm,delivery,-1,0.052632
+DV360,purchases,static_image,viewability,attention,1,0.105263
+DV360,purchases,static_image,hook_rate,attention,1,0.0
+DV360,purchases,static_image,view_rate,consumption,1,0.0
+DV360,purchases,static_image,hold_rate,consumption,1,0.0
+DV360,purchases,static_image,avg_watch_pct,consumption,1,0.0
+DV360,purchases,static_image,completion_rate,consumption,1,0.0
+DV360,purchases,static_image,cpv,consumption,-1,0.0
+DV360,purchases,static_image,cpcv,consumption,-1,0.0
+DV360,purchases,static_image,ctr,response,1,0.164474
+DV360,purchases,static_image,cpc,response,-1,0.098684
+DV360,purchases,static_image,engagement_rate,response,1,0.0
+DV360,purchases,static_image,ad_recall_rate,response,1,0.0
+DV360,purchases,static_image,lp_view_rate,outcome,1,0.068111
+DV360,purchases,static_image,cvr,outcome,1,0.283798
+DV360,purchases,static_image,cpa,outcome,-1,0.227038
+DV360,purchases,static_image,frequency,context,-1,0.0
+DV360,purchases,html5_banner,cpm,delivery,-1,0.052632
+DV360,purchases,html5_banner,viewability,attention,1,0.105263
+DV360,purchases,html5_banner,hook_rate,attention,1,0.0
+DV360,purchases,html5_banner,view_rate,consumption,1,0.0
+DV360,purchases,html5_banner,hold_rate,consumption,1,0.0
+DV360,purchases,html5_banner,avg_watch_pct,consumption,1,0.0
+DV360,purchases,html5_banner,completion_rate,consumption,1,0.0
+DV360,purchases,html5_banner,cpv,consumption,-1,0.0
+DV360,purchases,html5_banner,cpcv,consumption,-1,0.0
+DV360,purchases,html5_banner,ctr,response,1,0.164474
+DV360,purchases,html5_banner,cpc,response,-1,0.098684
+DV360,purchases,html5_banner,engagement_rate,response,1,0.0
+DV360,purchases,html5_banner,ad_recall_rate,response,1,0.0
+DV360,purchases,html5_banner,lp_view_rate,outcome,1,0.068111
+DV360,purchases,html5_banner,cvr,outcome,1,0.283798
+DV360,purchases,html5_banner,cpa,outcome,-1,0.227038
+DV360,purchases,html5_banner,frequency,context,-1,0.0
+DV360,purchases,short_video,cpm,delivery,-1,0.052632
+DV360,purchases,short_video,viewability,attention,1,0.046784
+DV360,purchases,short_video,hook_rate,attention,1,0.05848
+DV360,purchases,short_video,view_rate,consumption,1,0.0
+DV360,purchases,short_video,hold_rate,consumption,1,0.0
+DV360,purchases,short_video,avg_watch_pct,consumption,1,0.0
+DV360,purchases,short_video,completion_rate,consumption,1,0.0
+DV360,purchases,short_video,cpv,consumption,-1,0.0
+DV360,purchases,short_video,cpcv,consumption,-1,0.0
+DV360,purchases,short_video,ctr,response,1,0.164474
+DV360,purchases,short_video,cpc,response,-1,0.098684
+DV360,purchases,short_video,engagement_rate,response,1,0.0
+DV360,purchases,short_video,ad_recall_rate,response,1,0.0
+DV360,purchases,short_video,lp_view_rate,outcome,1,0.068111
+DV360,purchases,short_video,cvr,outcome,1,0.283798
+DV360,purchases,short_video,cpa,outcome,-1,0.227038
+DV360,purchases,short_video,frequency,context,-1,0.0
+DV360,purchases,long_video,cpm,delivery,-1,0.052632
+DV360,purchases,long_video,viewability,attention,1,0.046784
+DV360,purchases,long_video,hook_rate,attention,1,0.05848
+DV360,purchases,long_video,view_rate,consumption,1,0.0
+DV360,purchases,long_video,hold_rate,consumption,1,0.0
+DV360,purchases,long_video,avg_watch_pct,consumption,1,0.0
+DV360,purchases,long_video,completion_rate,consumption,1,0.0
+DV360,purchases,long_video,cpv,consumption,-1,0.0
+DV360,purchases,long_video,cpcv,consumption,-1,0.0
+DV360,purchases,long_video,ctr,response,1,0.164474
+DV360,purchases,long_video,cpc,response,-1,0.098684
+DV360,purchases,long_video,engagement_rate,response,1,0.0
+DV360,purchases,long_video,ad_recall_rate,response,1,0.0
+DV360,purchases,long_video,lp_view_rate,outcome,1,0.068111
+DV360,purchases,long_video,cvr,outcome,1,0.283798
+DV360,purchases,long_video,cpa,outcome,-1,0.227038
+DV360,purchases,long_video,frequency,context,-1,0.0
+Google Ads,reach,static_image,cpm,delivery,-1,0.35
+Google Ads,reach,static_image,viewability,attention,1,0.35
+Google Ads,reach,static_image,hook_rate,attention,1,0.0
+Google Ads,reach,static_image,view_rate,consumption,1,0.0
+Google Ads,reach,static_image,hold_rate,consumption,1,0.0
+Google Ads,reach,static_image,avg_watch_pct,consumption,1,0.0
+Google Ads,reach,static_image,completion_rate,consumption,1,0.0
+Google Ads,reach,static_image,cpv,consumption,-1,0.0
+Google Ads,reach,static_image,cpcv,consumption,-1,0.0
+Google Ads,reach,static_image,ctr,response,1,0.136364
+Google Ads,reach,static_image,cpc,response,-1,0.081818
+Google Ads,reach,static_image,engagement_rate,response,1,0.081818
+Google Ads,reach,static_image,ad_recall_rate,response,1,0.0
+Google Ads,reach,static_image,lp_view_rate,outcome,1,0.0
+Google Ads,reach,static_image,cvr,outcome,1,0.0
+Google Ads,reach,static_image,cpa,outcome,-1,0.0
+Google Ads,reach,static_image,frequency,context,-1,0.0
+Google Ads,reach,html5_banner,cpm,delivery,-1,0.35
+Google Ads,reach,html5_banner,viewability,attention,1,0.35
+Google Ads,reach,html5_banner,hook_rate,attention,1,0.0
+Google Ads,reach,html5_banner,view_rate,consumption,1,0.0
+Google Ads,reach,html5_banner,hold_rate,consumption,1,0.0
+Google Ads,reach,html5_banner,avg_watch_pct,consumption,1,0.0
+Google Ads,reach,html5_banner,completion_rate,consumption,1,0.0
+Google Ads,reach,html5_banner,cpv,consumption,-1,0.0
+Google Ads,reach,html5_banner,cpcv,consumption,-1,0.0
+Google Ads,reach,html5_banner,ctr,response,1,0.136364
+Google Ads,reach,html5_banner,cpc,response,-1,0.081818
+Google Ads,reach,html5_banner,engagement_rate,response,1,0.081818
+Google Ads,reach,html5_banner,ad_recall_rate,response,1,0.0
+Google Ads,reach,html5_banner,lp_view_rate,outcome,1,0.0
+Google Ads,reach,html5_banner,cvr,outcome,1,0.0
+Google Ads,reach,html5_banner,cpa,outcome,-1,0.0
+Google Ads,reach,html5_banner,frequency,context,-1,0.0
+Google Ads,reach,short_video,cpm,delivery,-1,0.3
+Google Ads,reach,short_video,viewability,attention,1,0.133333
+Google Ads,reach,short_video,hook_rate,attention,1,0.166667
+Google Ads,reach,short_video,view_rate,consumption,1,0.044444
+Google Ads,reach,short_video,hold_rate,consumption,1,0.031111
+Google Ads,reach,short_video,avg_watch_pct,consumption,1,0.035556
+Google Ads,reach,short_video,completion_rate,consumption,1,0.035556
+Google Ads,reach,short_video,cpv,consumption,-1,0.031111
+Google Ads,reach,short_video,cpcv,consumption,-1,0.022222
+Google Ads,reach,short_video,ctr,response,1,0.090909
+Google Ads,reach,short_video,cpc,response,-1,0.054545
+Google Ads,reach,short_video,engagement_rate,response,1,0.054545
+Google Ads,reach,short_video,ad_recall_rate,response,1,0.0
+Google Ads,reach,short_video,lp_view_rate,outcome,1,0.0
+Google Ads,reach,short_video,cvr,outcome,1,0.0
+Google Ads,reach,short_video,cpa,outcome,-1,0.0
+Google Ads,reach,short_video,frequency,context,-1,0.0
+Google Ads,reach,long_video,cpm,delivery,-1,0.3
+Google Ads,reach,long_video,viewability,attention,1,0.133333
+Google Ads,reach,long_video,hook_rate,attention,1,0.166667
+Google Ads,reach,long_video,view_rate,consumption,1,0.044444
+Google Ads,reach,long_video,hold_rate,consumption,1,0.031111
+Google Ads,reach,long_video,avg_watch_pct,consumption,1,0.035556
+Google Ads,reach,long_video,completion_rate,consumption,1,0.035556
+Google Ads,reach,long_video,cpv,consumption,-1,0.031111
+Google Ads,reach,long_video,cpcv,consumption,-1,0.022222
+Google Ads,reach,long_video,ctr,response,1,0.090909
+Google Ads,reach,long_video,cpc,response,-1,0.054545
+Google Ads,reach,long_video,engagement_rate,response,1,0.054545
+Google Ads,reach,long_video,ad_recall_rate,response,1,0.0
+Google Ads,reach,long_video,lp_view_rate,outcome,1,0.0
+Google Ads,reach,long_video,cvr,outcome,1,0.0
+Google Ads,reach,long_video,cpa,outcome,-1,0.0
+Google Ads,reach,long_video,frequency,context,-1,0.0
+Google Ads,reach,bumper,cpm,delivery,-1,0.35
+Google Ads,reach,bumper,viewability,attention,1,0.35
+Google Ads,reach,bumper,hook_rate,attention,1,0.0
+Google Ads,reach,bumper,view_rate,consumption,1,0.0
+Google Ads,reach,bumper,hold_rate,consumption,1,0.0
+Google Ads,reach,bumper,avg_watch_pct,consumption,1,0.0
+Google Ads,reach,bumper,completion_rate,consumption,1,0.0
+Google Ads,reach,bumper,cpv,consumption,-1,0.0
+Google Ads,reach,bumper,cpcv,consumption,-1,0.0
+Google Ads,reach,bumper,ctr,response,1,0.136364
+Google Ads,reach,bumper,cpc,response,-1,0.081818
+Google Ads,reach,bumper,engagement_rate,response,1,0.081818
+Google Ads,reach,bumper,ad_recall_rate,response,1,0.0
+Google Ads,reach,bumper,lp_view_rate,outcome,1,0.0
+Google Ads,reach,bumper,cvr,outcome,1,0.0
+Google Ads,reach,bumper,cpa,outcome,-1,0.0
+Google Ads,reach,bumper,frequency,context,-1,0.0
+Google Ads,viewable_impr,static_image,cpm,delivery,-1,0.35
+Google Ads,viewable_impr,static_image,viewability,attention,1,0.35
+Google Ads,viewable_impr,static_image,hook_rate,attention,1,0.0
+Google Ads,viewable_impr,static_image,view_rate,consumption,1,0.0
+Google Ads,viewable_impr,static_image,hold_rate,consumption,1,0.0
+Google Ads,viewable_impr,static_image,avg_watch_pct,consumption,1,0.0
+Google Ads,viewable_impr,static_image,completion_rate,consumption,1,0.0
+Google Ads,viewable_impr,static_image,cpv,consumption,-1,0.0
+Google Ads,viewable_impr,static_image,cpcv,consumption,-1,0.0
+Google Ads,viewable_impr,static_image,ctr,response,1,0.136364
+Google Ads,viewable_impr,static_image,cpc,response,-1,0.081818
+Google Ads,viewable_impr,static_image,engagement_rate,response,1,0.081818
+Google Ads,viewable_impr,static_image,ad_recall_rate,response,1,0.0
+Google Ads,viewable_impr,static_image,lp_view_rate,outcome,1,0.0
+Google Ads,viewable_impr,static_image,cvr,outcome,1,0.0
+Google Ads,viewable_impr,static_image,cpa,outcome,-1,0.0
+Google Ads,viewable_impr,static_image,frequency,context,-1,0.0
+Google Ads,viewable_impr,html5_banner,cpm,delivery,-1,0.35
+Google Ads,viewable_impr,html5_banner,viewability,attention,1,0.35
+Google Ads,viewable_impr,html5_banner,hook_rate,attention,1,0.0
+Google Ads,viewable_impr,html5_banner,view_rate,consumption,1,0.0
+Google Ads,viewable_impr,html5_banner,hold_rate,consumption,1,0.0
+Google Ads,viewable_impr,html5_banner,avg_watch_pct,consumption,1,0.0
+Google Ads,viewable_impr,html5_banner,completion_rate,consumption,1,0.0
+Google Ads,viewable_impr,html5_banner,cpv,consumption,-1,0.0
+Google Ads,viewable_impr,html5_banner,cpcv,consumption,-1,0.0
+Google Ads,viewable_impr,html5_banner,ctr,response,1,0.136364
+Google Ads,viewable_impr,html5_banner,cpc,response,-1,0.081818
+Google Ads,viewable_impr,html5_banner,engagement_rate,response,1,0.081818
+Google Ads,viewable_impr,html5_banner,ad_recall_rate,response,1,0.0
+Google Ads,viewable_impr,html5_banner,lp_view_rate,outcome,1,0.0
+Google Ads,viewable_impr,html5_banner,cvr,outcome,1,0.0
+Google Ads,viewable_impr,html5_banner,cpa,outcome,-1,0.0
+Google Ads,viewable_impr,html5_banner,frequency,context,-1,0.0
+Google Ads,viewable_impr,short_video,cpm,delivery,-1,0.20339
+Google Ads,viewable_impr,short_video,viewability,attention,1,0.338983
+Google Ads,viewable_impr,short_video,hook_rate,attention,1,0.169492
+Google Ads,viewable_impr,short_video,view_rate,consumption,1,0.033898
+Google Ads,viewable_impr,short_video,hold_rate,consumption,1,0.023729
+Google Ads,viewable_impr,short_video,avg_watch_pct,consumption,1,0.027119
+Google Ads,viewable_impr,short_video,completion_rate,consumption,1,0.027119
+Google Ads,viewable_impr,short_video,cpv,consumption,-1,0.023729
+Google Ads,viewable_impr,short_video,cpcv,consumption,-1,0.0
+Google Ads,viewable_impr,short_video,ctr,response,1,0.069337
+Google Ads,viewable_impr,short_video,cpc,response,-1,0.041602
+Google Ads,viewable_impr,short_video,engagement_rate,response,1,0.041602
+Google Ads,viewable_impr,short_video,ad_recall_rate,response,1,0.0
+Google Ads,viewable_impr,short_video,lp_view_rate,outcome,1,0.0
+Google Ads,viewable_impr,short_video,cvr,outcome,1,0.0
+Google Ads,viewable_impr,short_video,cpa,outcome,-1,0.0
+Google Ads,viewable_impr,short_video,frequency,context,-1,0.0
+Google Ads,viewable_impr,long_video,cpm,delivery,-1,0.20339
+Google Ads,viewable_impr,long_video,viewability,attention,1,0.338983
+Google Ads,viewable_impr,long_video,hook_rate,attention,1,0.169492
+Google Ads,viewable_impr,long_video,view_rate,consumption,1,0.033898
+Google Ads,viewable_impr,long_video,hold_rate,consumption,1,0.023729
+Google Ads,viewable_impr,long_video,avg_watch_pct,consumption,1,0.027119
+Google Ads,viewable_impr,long_video,completion_rate,consumption,1,0.027119
+Google Ads,viewable_impr,long_video,cpv,consumption,-1,0.023729
+Google Ads,viewable_impr,long_video,cpcv,consumption,-1,0.0
+Google Ads,viewable_impr,long_video,ctr,response,1,0.069337
+Google Ads,viewable_impr,long_video,cpc,response,-1,0.041602
+Google Ads,viewable_impr,long_video,engagement_rate,response,1,0.041602
+Google Ads,viewable_impr,long_video,ad_recall_rate,response,1,0.0
+Google Ads,viewable_impr,long_video,lp_view_rate,outcome,1,0.0
+Google Ads,viewable_impr,long_video,cvr,outcome,1,0.0
+Google Ads,viewable_impr,long_video,cpa,outcome,-1,0.0
+Google Ads,viewable_impr,long_video,frequency,context,-1,0.0
+Google Ads,viewable_impr,bumper,cpm,delivery,-1,0.35
+Google Ads,viewable_impr,bumper,viewability,attention,1,0.35
+Google Ads,viewable_impr,bumper,hook_rate,attention,1,0.0
+Google Ads,viewable_impr,bumper,view_rate,consumption,1,0.0
+Google Ads,viewable_impr,bumper,hold_rate,consumption,1,0.0
+Google Ads,viewable_impr,bumper,avg_watch_pct,consumption,1,0.0
+Google Ads,viewable_impr,bumper,completion_rate,consumption,1,0.0
+Google Ads,viewable_impr,bumper,cpv,consumption,-1,0.0
+Google Ads,viewable_impr,bumper,cpcv,consumption,-1,0.0
+Google Ads,viewable_impr,bumper,ctr,response,1,0.136364
+Google Ads,viewable_impr,bumper,cpc,response,-1,0.081818
+Google Ads,viewable_impr,bumper,engagement_rate,response,1,0.081818
+Google Ads,viewable_impr,bumper,ad_recall_rate,response,1,0.0
+Google Ads,viewable_impr,bumper,lp_view_rate,outcome,1,0.0
+Google Ads,viewable_impr,bumper,cvr,outcome,1,0.0
+Google Ads,viewable_impr,bumper,cpa,outcome,-1,0.0
+Google Ads,viewable_impr,bumper,frequency,context,-1,0.0
+Google Ads,video_views,short_video,cpm,delivery,-1,0.1
+Google Ads,video_views,short_video,viewability,attention,1,0.088889
+Google Ads,video_views,short_video,hook_rate,attention,1,0.111111
+Google Ads,video_views,short_video,view_rate,consumption,1,0.195035
+Google Ads,video_views,short_video,hold_rate,consumption,1,0.05461
+Google Ads,video_views,short_video,avg_watch_pct,consumption,1,0.062411
+Google Ads,video_views,short_video,completion_rate,consumption,1,0.062411
+Google Ads,video_views,short_video,cpv,consumption,-1,0.136525
+Google Ads,video_views,short_video,cpcv,consumption,-1,0.039007
+Google Ads,video_views,short_video,ctr,response,1,0.068182
+Google Ads,video_views,short_video,cpc,response,-1,0.040909
+Google Ads,video_views,short_video,engagement_rate,response,1,0.040909
+Google Ads,video_views,short_video,ad_recall_rate,response,1,0.0
+Google Ads,video_views,short_video,lp_view_rate,outcome,1,0.0
+Google Ads,video_views,short_video,cvr,outcome,1,0.0
+Google Ads,video_views,short_video,cpa,outcome,-1,0.0
+Google Ads,video_views,short_video,frequency,context,-1,0.0
+Google Ads,video_views,long_video,cpm,delivery,-1,0.1
+Google Ads,video_views,long_video,viewability,attention,1,0.088889
+Google Ads,video_views,long_video,hook_rate,attention,1,0.111111
+Google Ads,video_views,long_video,view_rate,consumption,1,0.195035
+Google Ads,video_views,long_video,hold_rate,consumption,1,0.05461
+Google Ads,video_views,long_video,avg_watch_pct,consumption,1,0.062411
+Google Ads,video_views,long_video,completion_rate,consumption,1,0.062411
+Google Ads,video_views,long_video,cpv,consumption,-1,0.136525
+Google Ads,video_views,long_video,cpcv,consumption,-1,0.039007
+Google Ads,video_views,long_video,ctr,response,1,0.068182
+Google Ads,video_views,long_video,cpc,response,-1,0.040909
+Google Ads,video_views,long_video,engagement_rate,response,1,0.040909
+Google Ads,video_views,long_video,ad_recall_rate,response,1,0.0
+Google Ads,video_views,long_video,lp_view_rate,outcome,1,0.0
+Google Ads,video_views,long_video,cvr,outcome,1,0.0
+Google Ads,video_views,long_video,cpa,outcome,-1,0.0
+Google Ads,video_views,long_video,frequency,context,-1,0.0
+Google Ads,completed_views,short_video,cpm,delivery,-1,0.1
+Google Ads,completed_views,short_video,viewability,attention,1,0.066667
+Google Ads,completed_views,short_video,hook_rate,attention,1,0.083333
+Google Ads,completed_views,short_video,view_rate,consumption,1,0.093023
+Google Ads,completed_views,short_video,hold_rate,consumption,1,0.065116
+Google Ads,completed_views,short_video,avg_watch_pct,consumption,1,0.074419
+Google Ads,completed_views,short_video,completion_rate,consumption,1,0.186047
+Google Ads,completed_views,short_video,cpv,consumption,-1,0.065116
+Google Ads,completed_views,short_video,cpcv,consumption,-1,0.116279
+Google Ads,completed_views,short_video,ctr,response,1,0.068182
+Google Ads,completed_views,short_video,cpc,response,-1,0.040909
+Google Ads,completed_views,short_video,engagement_rate,response,1,0.040909
+Google Ads,completed_views,short_video,ad_recall_rate,response,1,0.0
+Google Ads,completed_views,short_video,lp_view_rate,outcome,1,0.0
+Google Ads,completed_views,short_video,cvr,outcome,1,0.0
+Google Ads,completed_views,short_video,cpa,outcome,-1,0.0
+Google Ads,completed_views,short_video,frequency,context,-1,0.0
+Google Ads,completed_views,long_video,cpm,delivery,-1,0.1
+Google Ads,completed_views,long_video,viewability,attention,1,0.066667
+Google Ads,completed_views,long_video,hook_rate,attention,1,0.083333
+Google Ads,completed_views,long_video,view_rate,consumption,1,0.093023
+Google Ads,completed_views,long_video,hold_rate,consumption,1,0.065116
+Google Ads,completed_views,long_video,avg_watch_pct,consumption,1,0.074419
+Google Ads,completed_views,long_video,completion_rate,consumption,1,0.186047
+Google Ads,completed_views,long_video,cpv,consumption,-1,0.065116
+Google Ads,completed_views,long_video,cpcv,consumption,-1,0.116279
+Google Ads,completed_views,long_video,ctr,response,1,0.068182
+Google Ads,completed_views,long_video,cpc,response,-1,0.040909
+Google Ads,completed_views,long_video,engagement_rate,response,1,0.040909
+Google Ads,completed_views,long_video,ad_recall_rate,response,1,0.0
+Google Ads,completed_views,long_video,lp_view_rate,outcome,1,0.0
+Google Ads,completed_views,long_video,cvr,outcome,1,0.0
+Google Ads,completed_views,long_video,cpa,outcome,-1,0.0
+Google Ads,completed_views,long_video,frequency,context,-1,0.0
+Google Ads,engagement,static_image,cpm,delivery,-1,0.058824
+Google Ads,engagement,static_image,viewability,attention,1,0.235294
+Google Ads,engagement,static_image,hook_rate,attention,1,0.0
+Google Ads,engagement,static_image,view_rate,consumption,1,0.0
+Google Ads,engagement,static_image,hold_rate,consumption,1,0.0
+Google Ads,engagement,static_image,avg_watch_pct,consumption,1,0.0
+Google Ads,engagement,static_image,completion_rate,consumption,1,0.0
+Google Ads,engagement,static_image,cpv,consumption,-1,0.0
+Google Ads,engagement,static_image,cpcv,consumption,-1,0.0
+Google Ads,engagement,static_image,ctr,response,1,0.227704
+Google Ads,engagement,static_image,cpc,response,-1,0.136622
+Google Ads,engagement,static_image,engagement_rate,response,1,0.341556
+Google Ads,engagement,static_image,ad_recall_rate,response,1,0.0
+Google Ads,engagement,static_image,lp_view_rate,outcome,1,0.0
+Google Ads,engagement,static_image,cvr,outcome,1,0.0
+Google Ads,engagement,static_image,cpa,outcome,-1,0.0
+Google Ads,engagement,static_image,frequency,context,-1,0.0
+Google Ads,engagement,html5_banner,cpm,delivery,-1,0.058824
+Google Ads,engagement,html5_banner,viewability,attention,1,0.235294
+Google Ads,engagement,html5_banner,hook_rate,attention,1,0.0
+Google Ads,engagement,html5_banner,view_rate,consumption,1,0.0
+Google Ads,engagement,html5_banner,hold_rate,consumption,1,0.0
+Google Ads,engagement,html5_banner,avg_watch_pct,consumption,1,0.0
+Google Ads,engagement,html5_banner,completion_rate,consumption,1,0.0
+Google Ads,engagement,html5_banner,cpv,consumption,-1,0.0
+Google Ads,engagement,html5_banner,cpcv,consumption,-1,0.0
+Google Ads,engagement,html5_banner,ctr,response,1,0.227704
+Google Ads,engagement,html5_banner,cpc,response,-1,0.136622
+Google Ads,engagement,html5_banner,engagement_rate,response,1,0.341556
+Google Ads,engagement,html5_banner,ad_recall_rate,response,1,0.0
+Google Ads,engagement,html5_banner,lp_view_rate,outcome,1,0.0
+Google Ads,engagement,html5_banner,cvr,outcome,1,0.0
+Google Ads,engagement,html5_banner,cpa,outcome,-1,0.0
+Google Ads,engagement,html5_banner,frequency,context,-1,0.0
+Google Ads,engagement,short_video,cpm,delivery,-1,0.050847
+Google Ads,engagement,short_video,viewability,attention,1,0.090395
+Google Ads,engagement,short_video,hook_rate,attention,1,0.112994
+Google Ads,engagement,short_video,view_rate,consumption,1,0.033898
+Google Ads,engagement,short_video,hold_rate,consumption,1,0.023729
+Google Ads,engagement,short_video,avg_watch_pct,consumption,1,0.027119
+Google Ads,engagement,short_video,completion_rate,consumption,1,0.027119
+Google Ads,engagement,short_video,cpv,consumption,-1,0.023729
+Google Ads,engagement,short_video,cpcv,consumption,-1,0.0
+Google Ads,engagement,short_video,ctr,response,1,0.196829
+Google Ads,engagement,short_video,cpc,response,-1,0.118097
+Google Ads,engagement,short_video,engagement_rate,response,1,0.295243
+Google Ads,engagement,short_video,ad_recall_rate,response,1,0.0
+Google Ads,engagement,short_video,lp_view_rate,outcome,1,0.0
+Google Ads,engagement,short_video,cvr,outcome,1,0.0
+Google Ads,engagement,short_video,cpa,outcome,-1,0.0
+Google Ads,engagement,short_video,frequency,context,-1,0.0
+Google Ads,engagement,long_video,cpm,delivery,-1,0.050847
+Google Ads,engagement,long_video,viewability,attention,1,0.090395
+Google Ads,engagement,long_video,hook_rate,attention,1,0.112994
+Google Ads,engagement,long_video,view_rate,consumption,1,0.033898
+Google Ads,engagement,long_video,hold_rate,consumption,1,0.023729
+Google Ads,engagement,long_video,avg_watch_pct,consumption,1,0.027119
+Google Ads,engagement,long_video,completion_rate,consumption,1,0.027119
+Google Ads,engagement,long_video,cpv,consumption,-1,0.023729
+Google Ads,engagement,long_video,cpcv,consumption,-1,0.0
+Google Ads,engagement,long_video,ctr,response,1,0.196829
+Google Ads,engagement,long_video,cpc,response,-1,0.118097
+Google Ads,engagement,long_video,engagement_rate,response,1,0.295243
+Google Ads,engagement,long_video,ad_recall_rate,response,1,0.0
+Google Ads,engagement,long_video,lp_view_rate,outcome,1,0.0
+Google Ads,engagement,long_video,cvr,outcome,1,0.0
+Google Ads,engagement,long_video,cpa,outcome,-1,0.0
+Google Ads,engagement,long_video,frequency,context,-1,0.0
+Google Ads,clicks,static_image,cpm,delivery,-1,0.059443
+Google Ads,clicks,static_image,viewability,attention,1,0.17833
+Google Ads,clicks,static_image,hook_rate,attention,1,0.0
+Google Ads,clicks,static_image,view_rate,consumption,1,0.0
+Google Ads,clicks,static_image,hold_rate,consumption,1,0.0
+Google Ads,clicks,static_image,avg_watch_pct,consumption,1,0.0
+Google Ads,clicks,static_image,completion_rate,consumption,1,0.0
+Google Ads,clicks,static_image,cpv,consumption,-1,0.0
+Google Ads,clicks,static_image,cpcv,consumption,-1,0.0
+Google Ads,clicks,static_image,ctr,response,1,0.35
+Google Ads,clicks,static_image,cpc,response,-1,0.251988
+Google Ads,clicks,static_image,engagement_rate,response,1,0.100795
+Google Ads,clicks,static_image,ad_recall_rate,response,1,0.0
+Google Ads,clicks,static_image,lp_view_rate,outcome,1,0.059443
+Google Ads,clicks,static_image,cvr,outcome,1,0.0
+Google Ads,clicks,static_image,cpa,outcome,-1,0.0
+Google Ads,clicks,static_image,frequency,context,-1,0.0
+Google Ads,clicks,html5_banner,cpm,delivery,-1,0.059443
+Google Ads,clicks,html5_banner,viewability,attention,1,0.17833
+Google Ads,clicks,html5_banner,hook_rate,attention,1,0.0
+Google Ads,clicks,html5_banner,view_rate,consumption,1,0.0
+Google Ads,clicks,html5_banner,hold_rate,consumption,1,0.0
+Google Ads,clicks,html5_banner,avg_watch_pct,consumption,1,0.0
+Google Ads,clicks,html5_banner,completion_rate,consumption,1,0.0
+Google Ads,clicks,html5_banner,cpv,consumption,-1,0.0
+Google Ads,clicks,html5_banner,cpcv,consumption,-1,0.0
+Google Ads,clicks,html5_banner,ctr,response,1,0.35
+Google Ads,clicks,html5_banner,cpc,response,-1,0.251988
+Google Ads,clicks,html5_banner,engagement_rate,response,1,0.100795
+Google Ads,clicks,html5_banner,ad_recall_rate,response,1,0.0
+Google Ads,clicks,html5_banner,lp_view_rate,outcome,1,0.059443
+Google Ads,clicks,html5_banner,cvr,outcome,1,0.0
+Google Ads,clicks,html5_banner,cpa,outcome,-1,0.0
+Google Ads,clicks,html5_banner,frequency,context,-1,0.0
+Google Ads,clicks,short_video,cpm,delivery,-1,0.057122
+Google Ads,clicks,short_video,viewability,attention,1,0.076162
+Google Ads,clicks,short_video,hook_rate,attention,1,0.095203
+Google Ads,clicks,short_video,view_rate,consumption,1,0.025387
+Google Ads,clicks,short_video,hold_rate,consumption,1,0.0
+Google Ads,clicks,short_video,avg_watch_pct,consumption,1,0.0
+Google Ads,clicks,short_video,completion_rate,consumption,1,0.0
+Google Ads,clicks,short_video,cpv,consumption,-1,0.0
+Google Ads,clicks,short_video,cpcv,consumption,-1,0.0
+Google Ads,clicks,short_video,ctr,response,1,0.35
+Google Ads,clicks,short_video,cpc,response,-1,0.242146
+Google Ads,clicks,short_video,engagement_rate,response,1,0.096858
+Google Ads,clicks,short_video,ad_recall_rate,response,1,0.0
+Google Ads,clicks,short_video,lp_view_rate,outcome,1,0.057122
+Google Ads,clicks,short_video,cvr,outcome,1,0.0
+Google Ads,clicks,short_video,cpa,outcome,-1,0.0
+Google Ads,clicks,short_video,frequency,context,-1,0.0
+Google Ads,clicks,long_video,cpm,delivery,-1,0.057122
+Google Ads,clicks,long_video,viewability,attention,1,0.076162
+Google Ads,clicks,long_video,hook_rate,attention,1,0.095203
+Google Ads,clicks,long_video,view_rate,consumption,1,0.025387
+Google Ads,clicks,long_video,hold_rate,consumption,1,0.0
+Google Ads,clicks,long_video,avg_watch_pct,consumption,1,0.0
+Google Ads,clicks,long_video,completion_rate,consumption,1,0.0
+Google Ads,clicks,long_video,cpv,consumption,-1,0.0
+Google Ads,clicks,long_video,cpcv,consumption,-1,0.0
+Google Ads,clicks,long_video,ctr,response,1,0.35
+Google Ads,clicks,long_video,cpc,response,-1,0.242146
+Google Ads,clicks,long_video,engagement_rate,response,1,0.096858
+Google Ads,clicks,long_video,ad_recall_rate,response,1,0.0
+Google Ads,clicks,long_video,lp_view_rate,outcome,1,0.057122
+Google Ads,clicks,long_video,cvr,outcome,1,0.0
+Google Ads,clicks,long_video,cpa,outcome,-1,0.0
+Google Ads,clicks,long_video,frequency,context,-1,0.0
+Google Ads,landing_page_views,static_image,cpm,delivery,-1,0.052632
+Google Ads,landing_page_views,static_image,viewability,attention,1,0.157895
+Google Ads,landing_page_views,static_image,hook_rate,attention,1,0.0
+Google Ads,landing_page_views,static_image,view_rate,consumption,1,0.0
+Google Ads,landing_page_views,static_image,hold_rate,consumption,1,0.0
+Google Ads,landing_page_views,static_image,avg_watch_pct,consumption,1,0.0
+Google Ads,landing_page_views,static_image,completion_rate,consumption,1,0.0
+Google Ads,landing_page_views,static_image,cpv,consumption,-1,0.0
+Google Ads,landing_page_views,static_image,cpcv,consumption,-1,0.0
+Google Ads,landing_page_views,static_image,ctr,response,1,0.320057
+Google Ads,landing_page_views,static_image,cpc,response,-1,0.076814
+Google Ads,landing_page_views,static_image,engagement_rate,response,1,0.076814
+Google Ads,landing_page_views,static_image,ad_recall_rate,response,1,0.0
+Google Ads,landing_page_views,static_image,lp_view_rate,outcome,1,0.315789
+Google Ads,landing_page_views,static_image,cvr,outcome,1,0.0
+Google Ads,landing_page_views,static_image,cpa,outcome,-1,0.0
+Google Ads,landing_page_views,static_image,frequency,context,-1,0.0
+Google Ads,landing_page_views,html5_banner,cpm,delivery,-1,0.052632
+Google Ads,landing_page_views,html5_banner,viewability,attention,1,0.157895
+Google Ads,landing_page_views,html5_banner,hook_rate,attention,1,0.0
+Google Ads,landing_page_views,html5_banner,view_rate,consumption,1,0.0
+Google Ads,landing_page_views,html5_banner,hold_rate,consumption,1,0.0
+Google Ads,landing_page_views,html5_banner,avg_watch_pct,consumption,1,0.0
+Google Ads,landing_page_views,html5_banner,completion_rate,consumption,1,0.0
+Google Ads,landing_page_views,html5_banner,cpv,consumption,-1,0.0
+Google Ads,landing_page_views,html5_banner,cpcv,consumption,-1,0.0
+Google Ads,landing_page_views,html5_banner,ctr,response,1,0.320057
+Google Ads,landing_page_views,html5_banner,cpc,response,-1,0.076814
+Google Ads,landing_page_views,html5_banner,engagement_rate,response,1,0.076814
+Google Ads,landing_page_views,html5_banner,ad_recall_rate,response,1,0.0
+Google Ads,landing_page_views,html5_banner,lp_view_rate,outcome,1,0.315789
+Google Ads,landing_page_views,html5_banner,cvr,outcome,1,0.0
+Google Ads,landing_page_views,html5_banner,cpa,outcome,-1,0.0
+Google Ads,landing_page_views,html5_banner,frequency,context,-1,0.0
+Google Ads,landing_page_views,short_video,cpm,delivery,-1,0.052632
+Google Ads,landing_page_views,short_video,viewability,attention,1,0.070175
+Google Ads,landing_page_views,short_video,hook_rate,attention,1,0.087719
+Google Ads,landing_page_views,short_video,view_rate,consumption,1,0.0
+Google Ads,landing_page_views,short_video,hold_rate,consumption,1,0.0
+Google Ads,landing_page_views,short_video,avg_watch_pct,consumption,1,0.0
+Google Ads,landing_page_views,short_video,completion_rate,consumption,1,0.0
+Google Ads,landing_page_views,short_video,cpv,consumption,-1,0.0
+Google Ads,landing_page_views,short_video,cpcv,consumption,-1,0.0
+Google Ads,landing_page_views,short_video,ctr,response,1,0.320057
+Google Ads,landing_page_views,short_video,cpc,response,-1,0.076814
+Google Ads,landing_page_views,short_video,engagement_rate,response,1,0.076814
+Google Ads,landing_page_views,short_video,ad_recall_rate,response,1,0.0
+Google Ads,landing_page_views,short_video,lp_view_rate,outcome,1,0.315789
+Google Ads,landing_page_views,short_video,cvr,outcome,1,0.0
+Google Ads,landing_page_views,short_video,cpa,outcome,-1,0.0
+Google Ads,landing_page_views,short_video,frequency,context,-1,0.0
+Google Ads,landing_page_views,long_video,cpm,delivery,-1,0.052632
+Google Ads,landing_page_views,long_video,viewability,attention,1,0.070175
+Google Ads,landing_page_views,long_video,hook_rate,attention,1,0.087719
+Google Ads,landing_page_views,long_video,view_rate,consumption,1,0.0
+Google Ads,landing_page_views,long_video,hold_rate,consumption,1,0.0
+Google Ads,landing_page_views,long_video,avg_watch_pct,consumption,1,0.0
+Google Ads,landing_page_views,long_video,completion_rate,consumption,1,0.0
+Google Ads,landing_page_views,long_video,cpv,consumption,-1,0.0
+Google Ads,landing_page_views,long_video,cpcv,consumption,-1,0.0
+Google Ads,landing_page_views,long_video,ctr,response,1,0.320057
+Google Ads,landing_page_views,long_video,cpc,response,-1,0.076814
+Google Ads,landing_page_views,long_video,engagement_rate,response,1,0.076814
+Google Ads,landing_page_views,long_video,ad_recall_rate,response,1,0.0
+Google Ads,landing_page_views,long_video,lp_view_rate,outcome,1,0.315789
+Google Ads,landing_page_views,long_video,cvr,outcome,1,0.0
+Google Ads,landing_page_views,long_video,cpa,outcome,-1,0.0
+Google Ads,landing_page_views,long_video,frequency,context,-1,0.0
+Google Ads,leads,static_image,cpm,delivery,-1,0.052632
+Google Ads,leads,static_image,viewability,attention,1,0.105263
+Google Ads,leads,static_image,hook_rate,attention,1,0.0
+Google Ads,leads,static_image,view_rate,consumption,1,0.0
+Google Ads,leads,static_image,hold_rate,consumption,1,0.0
+Google Ads,leads,static_image,avg_watch_pct,consumption,1,0.0
+Google Ads,leads,static_image,completion_rate,consumption,1,0.0
+Google Ads,leads,static_image,cpv,consumption,-1,0.0
+Google Ads,leads,static_image,cpcv,consumption,-1,0.0
+Google Ads,leads,static_image,ctr,response,1,0.143541
+Google Ads,leads,static_image,cpc,response,-1,0.086124
+Google Ads,leads,static_image,engagement_rate,response,1,0.086124
+Google Ads,leads,static_image,ad_recall_rate,response,1,0.0
+Google Ads,leads,static_image,lp_view_rate,outcome,1,0.06192
+Google Ads,leads,static_image,cvr,outcome,1,0.257998
+Google Ads,leads,static_image,cpa,outcome,-1,0.206398
+Google Ads,leads,static_image,frequency,context,-1,0.0
+Google Ads,leads,html5_banner,cpm,delivery,-1,0.052632
+Google Ads,leads,html5_banner,viewability,attention,1,0.105263
+Google Ads,leads,html5_banner,hook_rate,attention,1,0.0
+Google Ads,leads,html5_banner,view_rate,consumption,1,0.0
+Google Ads,leads,html5_banner,hold_rate,consumption,1,0.0
+Google Ads,leads,html5_banner,avg_watch_pct,consumption,1,0.0
+Google Ads,leads,html5_banner,completion_rate,consumption,1,0.0
+Google Ads,leads,html5_banner,cpv,consumption,-1,0.0
+Google Ads,leads,html5_banner,cpcv,consumption,-1,0.0
+Google Ads,leads,html5_banner,ctr,response,1,0.143541
+Google Ads,leads,html5_banner,cpc,response,-1,0.086124
+Google Ads,leads,html5_banner,engagement_rate,response,1,0.086124
+Google Ads,leads,html5_banner,ad_recall_rate,response,1,0.0
+Google Ads,leads,html5_banner,lp_view_rate,outcome,1,0.06192
+Google Ads,leads,html5_banner,cvr,outcome,1,0.257998
+Google Ads,leads,html5_banner,cpa,outcome,-1,0.206398
+Google Ads,leads,html5_banner,frequency,context,-1,0.0
+Google Ads,leads,short_video,cpm,delivery,-1,0.052632
+Google Ads,leads,short_video,viewability,attention,1,0.046784
+Google Ads,leads,short_video,hook_rate,attention,1,0.05848
+Google Ads,leads,short_video,view_rate,consumption,1,0.0
+Google Ads,leads,short_video,hold_rate,consumption,1,0.0
+Google Ads,leads,short_video,avg_watch_pct,consumption,1,0.0
+Google Ads,leads,short_video,completion_rate,consumption,1,0.0
+Google Ads,leads,short_video,cpv,consumption,-1,0.0
+Google Ads,leads,short_video,cpcv,consumption,-1,0.0
+Google Ads,leads,short_video,ctr,response,1,0.143541
+Google Ads,leads,short_video,cpc,response,-1,0.086124
+Google Ads,leads,short_video,engagement_rate,response,1,0.086124
+Google Ads,leads,short_video,ad_recall_rate,response,1,0.0
+Google Ads,leads,short_video,lp_view_rate,outcome,1,0.06192
+Google Ads,leads,short_video,cvr,outcome,1,0.257998
+Google Ads,leads,short_video,cpa,outcome,-1,0.206398
+Google Ads,leads,short_video,frequency,context,-1,0.0
+Google Ads,leads,long_video,cpm,delivery,-1,0.052632
+Google Ads,leads,long_video,viewability,attention,1,0.046784
+Google Ads,leads,long_video,hook_rate,attention,1,0.05848
+Google Ads,leads,long_video,view_rate,consumption,1,0.0
+Google Ads,leads,long_video,hold_rate,consumption,1,0.0
+Google Ads,leads,long_video,avg_watch_pct,consumption,1,0.0
+Google Ads,leads,long_video,completion_rate,consumption,1,0.0
+Google Ads,leads,long_video,cpv,consumption,-1,0.0
+Google Ads,leads,long_video,cpcv,consumption,-1,0.0
+Google Ads,leads,long_video,ctr,response,1,0.143541
+Google Ads,leads,long_video,cpc,response,-1,0.086124
+Google Ads,leads,long_video,engagement_rate,response,1,0.086124
+Google Ads,leads,long_video,ad_recall_rate,response,1,0.0
+Google Ads,leads,long_video,lp_view_rate,outcome,1,0.06192
+Google Ads,leads,long_video,cvr,outcome,1,0.257998
+Google Ads,leads,long_video,cpa,outcome,-1,0.206398
+Google Ads,leads,long_video,frequency,context,-1,0.0
+Google Ads,purchases,static_image,cpm,delivery,-1,0.052632
+Google Ads,purchases,static_image,viewability,attention,1,0.105263
+Google Ads,purchases,static_image,hook_rate,attention,1,0.0
+Google Ads,purchases,static_image,view_rate,consumption,1,0.0
+Google Ads,purchases,static_image,hold_rate,consumption,1,0.0
+Google Ads,purchases,static_image,avg_watch_pct,consumption,1,0.0
+Google Ads,purchases,static_image,completion_rate,consumption,1,0.0
+Google Ads,purchases,static_image,cpv,consumption,-1,0.0
+Google Ads,purchases,static_image,cpcv,consumption,-1,0.0
+Google Ads,purchases,static_image,ctr,response,1,0.119617
+Google Ads,purchases,static_image,cpc,response,-1,0.07177
+Google Ads,purchases,static_image,engagement_rate,response,1,0.07177
+Google Ads,purchases,static_image,ad_recall_rate,response,1,0.0
+Google Ads,purchases,static_image,lp_view_rate,outcome,1,0.068111
+Google Ads,purchases,static_image,cvr,outcome,1,0.283798
+Google Ads,purchases,static_image,cpa,outcome,-1,0.227038
+Google Ads,purchases,static_image,frequency,context,-1,0.0
+Google Ads,purchases,html5_banner,cpm,delivery,-1,0.052632
+Google Ads,purchases,html5_banner,viewability,attention,1,0.105263
+Google Ads,purchases,html5_banner,hook_rate,attention,1,0.0
+Google Ads,purchases,html5_banner,view_rate,consumption,1,0.0
+Google Ads,purchases,html5_banner,hold_rate,consumption,1,0.0
+Google Ads,purchases,html5_banner,avg_watch_pct,consumption,1,0.0
+Google Ads,purchases,html5_banner,completion_rate,consumption,1,0.0
+Google Ads,purchases,html5_banner,cpv,consumption,-1,0.0
+Google Ads,purchases,html5_banner,cpcv,consumption,-1,0.0
+Google Ads,purchases,html5_banner,ctr,response,1,0.119617
+Google Ads,purchases,html5_banner,cpc,response,-1,0.07177
+Google Ads,purchases,html5_banner,engagement_rate,response,1,0.07177
+Google Ads,purchases,html5_banner,ad_recall_rate,response,1,0.0
+Google Ads,purchases,html5_banner,lp_view_rate,outcome,1,0.068111
+Google Ads,purchases,html5_banner,cvr,outcome,1,0.283798
+Google Ads,purchases,html5_banner,cpa,outcome,-1,0.227038
+Google Ads,purchases,html5_banner,frequency,context,-1,0.0
+Google Ads,purchases,short_video,cpm,delivery,-1,0.052632
+Google Ads,purchases,short_video,viewability,attention,1,0.046784
+Google Ads,purchases,short_video,hook_rate,attention,1,0.05848
+Google Ads,purchases,short_video,view_rate,consumption,1,0.0
+Google Ads,purchases,short_video,hold_rate,consumption,1,0.0
+Google Ads,purchases,short_video,avg_watch_pct,consumption,1,0.0
+Google Ads,purchases,short_video,completion_rate,consumption,1,0.0
+Google Ads,purchases,short_video,cpv,consumption,-1,0.0
+Google Ads,purchases,short_video,cpcv,consumption,-1,0.0
+Google Ads,purchases,short_video,ctr,response,1,0.119617
+Google Ads,purchases,short_video,cpc,response,-1,0.07177
+Google Ads,purchases,short_video,engagement_rate,response,1,0.07177
+Google Ads,purchases,short_video,ad_recall_rate,response,1,0.0
+Google Ads,purchases,short_video,lp_view_rate,outcome,1,0.068111
+Google Ads,purchases,short_video,cvr,outcome,1,0.283798
+Google Ads,purchases,short_video,cpa,outcome,-1,0.227038
+Google Ads,purchases,short_video,frequency,context,-1,0.0
+Google Ads,purchases,long_video,cpm,delivery,-1,0.052632
+Google Ads,purchases,long_video,viewability,attention,1,0.046784
+Google Ads,purchases,long_video,hook_rate,attention,1,0.05848
+Google Ads,purchases,long_video,view_rate,consumption,1,0.0
+Google Ads,purchases,long_video,hold_rate,consumption,1,0.0
+Google Ads,purchases,long_video,avg_watch_pct,consumption,1,0.0
+Google Ads,purchases,long_video,completion_rate,consumption,1,0.0
+Google Ads,purchases,long_video,cpv,consumption,-1,0.0
+Google Ads,purchases,long_video,cpcv,consumption,-1,0.0
+Google Ads,purchases,long_video,ctr,response,1,0.119617
+Google Ads,purchases,long_video,cpc,response,-1,0.07177
+Google Ads,purchases,long_video,engagement_rate,response,1,0.07177
+Google Ads,purchases,long_video,ad_recall_rate,response,1,0.0
+Google Ads,purchases,long_video,lp_view_rate,outcome,1,0.068111
+Google Ads,purchases,long_video,cvr,outcome,1,0.283798
+Google Ads,purchases,long_video,cpa,outcome,-1,0.227038
+Google Ads,purchases,long_video,frequency,context,-1,0.0
