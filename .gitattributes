@@ -1,0 +1,2 @@
+# Count SQL in the GitHub language statistics
+*.sql linguist-detectable=true linguist-language=SQL
